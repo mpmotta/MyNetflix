@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Minha Netflix</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@800&family=Roboto:wght@300;400;700;900&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdn.plyr.io/3.7.8/plyr.css" />
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="intro-animation">
+        <div class="intro-content">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/0/08/Netflix_2015_logo.svg" class="intro-logo">
+            <br>
+            <button id="start-btn" onclick="startExperience()">INICIAR O APLICATIVO</button>
+        </div>
+    </div>
+    <audio id="intro-sound" src="tudum.mp3"></audio>
+
+    <div class="nav" id="nav">
+        <img class="nav_logo" src="https://upload.wikimedia.org/wikipedia/commons/0/08/Netflix_2015_logo.svg" alt="Netflix Logo" onclick="goHome()">
+    </div>
+
+    <div id="categories-menu" class="main-container">
+        <h1 class="section-title">Escolha uma Coleção</h1>
+        <div id="categories-grid" class="categories-grid"></div>
+    </div>
+
+    <div id="movies-view" class="main-container" style="display: none;">
+        <button class="btn-back" onclick="goHome()">← Voltar para Categorias</button>
+        <h1 id="category-header-title" class="section-title">Nome da Categoria</h1>
+        <div id="movies-grid" class="movies-grid"></div>
+    </div>
+
+    <div id="movie-details-view" class="details-container" style="display: none;">
+        <div class="details-content">
+            <button class="btn-back" onclick="goBackToMovies()">← Voltar para Lista</button>
+            <h1 id="detail-title">Título</h1>
+            <div class="meta-info">
+                <span id="detail-year">Ano</span>
+            </div>
+            <p id="detail-overview">Sinopse...</p>
+            
+            <div class="action-buttons">
+                <button id="btn-watch" class="btn-large btn-red">▶ ASSISTIR</button>
+                <button id="btn-cast" class="btn-large btn-yellow">★ ATORES</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="cast-view" class="main-container" style="display: none;">
+        <button class="btn-back" onclick="closeCastView()">← Voltar para o Filme</button>
+        <h1 class="section-title">Elenco Principal</h1>
+        <div id="cast-grid" class="cast-grid"></div>
+    </div>
+
+    <div id="actor-details-view" class="main-container" style="display: none;">
+        <button class="btn-back" onclick="closeActorView()">← Voltar para Elenco</button>
+        
+        <div class="actor-header">
+            <img id="actor-profile-img" src="" alt="Foto do Ator">
+            <div class="actor-info-text">
+                <h1 id="actor-name">Nome do Ator</h1>
+                <p id="actor-birth">Data de Nascimento</p>
+                <div class="actor-bio" id="actor-bio">Biografia...</div>
+            </div>
+        </div>
+
+        <h2 class="section-title" style="margin-top: 40px;">Filmografia</h2>
+        <div id="actor-movies-grid" class="movies-grid"></div>
+    </div>
+
+    <div id="video-overlay" class="video-overlay">
+        <button class="close-video" onclick="closeVideoPlayer()">X</button>
+        <div id="video-container" style="width: 100%; height: 100%;"></div>
+    </div>
+
+    <script src="https://cdn.plyr.io/3.7.8/plyr.polyfilled.js"></script>
+    <script src="filmes.js"></script>
+    <script src="drive.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
