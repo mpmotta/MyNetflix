@@ -1,6 +1,14 @@
+<div align="center">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/0/08/Netflix_2015_logo.svg" height="100" alt="Netflix Logo" style="margin-right: 20px;" />
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://www.themoviedb.org/assets/2/v4/logos/v2/blue_square_2-d537fb228cf3ded904ef09b136fe3fec72548ebc1fea3fbbd1ad9e36364db38b.svg" height="100" alt="TMDB Logo" />
+</div>
+
+<br>
+
 # 🎬 My Netflix - Local Media Center
 
-Um front-end moderno e responsivo que transforma sua pasta de vídeos locais em uma experiência de streaming estilo Netflix. O projeto consuma a API do [TheMovieDB (TMDB)](https://www.themoviedb.org/) para obter capas, sinopses, elenco e biografias automaticamente.
+Um front-end moderno e responsivo que transforma sua pasta de vídeos locais em uma experiência de streaming estilo Netflix. O projeto consome a API do [TheMovieDB (TMDB)](https://www.themoviedb.org/) para obter capas, sinopses, elenco e biografias automaticamente.
 
 ![Status](https://img.shields.io/badge/Status-Concluído-green)
 ![Tech](https://img.shields.io/badge/Tech-HTML%20%7C%20CSS%20%7C%20JS-blue)
@@ -9,11 +17,11 @@ Um front-end moderno e responsivo que transforma sua pasta de vídeos locais em 
 
 - **Interface Imersiva:** Design escuro inspirado na Netflix com animação de introdução ("Tudum").
 - **Player Profissional:** Utiliza a biblioteca **Plyr.js** para reprodução de vídeo.
-- **Suporte a Legendas:** Converte automaticamente arquivos locais `.srt` para o formato web, com estilo personalizado (Fonte arredondada amarela).
+- **Suporte a Legendas:** Converte automaticamente arquivos locais `.srt` para o formato web, com estilo personalizado (Fonte Nunito arredondada amarela).
 - **Dados Automáticos:** Busca pôsteres, backdrops e sinopses via API do TMDB.
 - **Informações de Elenco:**
   - Lista de atores com fotos.
-  - Perfil individual do ator com biografia (com fallback para inglês) e filmografia.
+  - Perfil individual do ator com biografia (com fallback para inglês) e filmografia visual.
 - **Organização:** Sistema de categorias (Sagas, Gêneros, etc.).
 - **Navegação:** Fluxo completo: Categorias -> Lista de Filmes -> Detalhes -> Player.
 - **Google Drive (Opcional):** Suporte para rodar vídeos hospedados no Drive.
