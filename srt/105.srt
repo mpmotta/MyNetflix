@@ -1076,7 +1076,7 @@ Doc!
 
 242
 00:19:25,780 --> 00:19:29,822
-Bem-vindo à minha ˙ltima experiência.
+Bem-vindo à minha última experiência.
 Esperei a vida toda por isto!
 
 243
@@ -2960,7 +2960,7 @@ Diz tudo.
 
 665
 00:53:58,357 --> 00:54:01,816
-Doc, é minha ˙nica esperança.
+Doc, é minha única esperança.
 
 666
 00:54:01,851 --> 00:54:03,781
@@ -2968,7 +2968,7 @@ Marty, sinto muito.
 
 667
 00:54:03,816 --> 00:54:07,566
-A ˙nica fonte capaz de gerar
+A única fonte capaz de gerar
 1,21 gigawatts de eletricidade...
 
 668
@@ -5461,7 +5461,7 @@ posso ir? O carro está batido.
 1235
 01:48:37,802 --> 01:48:40,885
 - O carro está ótimo.
-- Por que sou o ˙ltimo a saber?
+- Por que sou o último a saber?
 
 1236
 01:48:40,920 --> 01:48:45,111

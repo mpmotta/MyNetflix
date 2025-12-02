@@ -1,0 +1,5026 @@
+1
+00:00:35,498 --> 00:00:41,471
+<i>Michael Rennie ficou doente</i>
+<i>no dia em que a Terra parou</i>
+
+2
+00:00:41,504 --> 00:00:46,476
+<i>mas nos disse</i>
+<i>onde estamos</i>
+
+3
+00:00:46,509 --> 00:00:52,182
+<i>Flash Gordon estava lá</i>
+<i>de cueca prateada</i>
+
+4
+00:00:52,215 --> 00:00:57,253
+<i>Claude Rains</i>
+<i>era o Homem Invisível</i>
+
+5
+00:00:57,287 --> 00:01:00,323
+<i>então,</i>
+<i>alguma coisa deu errado</i>
+
+6
+00:01:00,357 --> 00:01:02,859
+<i>para Fay Wray e King Kong</i>
+
+7
+00:01:02,892 --> 00:01:07,931
+<i>eles ficaram presos</i>
+<i>num engarrafamento de celuloide</i>
+
+8
+00:01:07,964 --> 00:01:13,937
+<i>e num ritmo mortal</i>
+<i>veio do espaço sideral</i>
+
+9
+00:01:13,970 --> 00:01:18,475
+<i>e a mensagem</i>
+<i>era a seguinte</i>
+
+10
+00:01:20,710 --> 00:01:23,880
+<i>ficção científica</i>
+
+11
+00:01:26,349 --> 00:01:29,619
+<i>sessão dupla</i>
+
+12
+00:01:31,788 --> 00:01:35,325
+<i>o Dr. X</i>
+
+13
+00:01:36,826 --> 00:01:40,296
+<i>vai criar uma criatura</i>
+
+14
+00:01:41,698 --> 00:01:45,135
+<i>veja os andróides lutando</i>
+
+15
+00:01:47,837 --> 00:01:51,675
+<i>Brad e Janet</i>
+
+16
+00:01:52,475 --> 00:01:56,813
+<i>Anne Francis estrelando</i>
+
+17
+00:01:58,348 --> 00:02:01,251
+<i>"Planeta Proibido"</i>
+
+18
+00:02:07,257 --> 00:02:12,162
+<i>na sessão dupla</i>
+<i>da meia-noite</i>
+
+19
+00:02:12,195 --> 00:02:14,798
+<i>no cinema</i>
+
+20
+00:02:23,773 --> 00:02:29,245
+<i>eu sabia que Leo G. Carrol</i>
+<i>estava em maus lençóis</i>
+
+21
+00:02:29,279 --> 00:02:33,950
+<i>quando a tarântula</i>
+<i>correu para as colinas</i>
+
+22
+00:02:34,651 --> 00:02:39,856
+<i>eu fiquei excitado</i>
+<i>quando vi Janette Scott</i>
+
+23
+00:02:39,889 --> 00:02:44,094
+<i>lutar um trífido</i>
+<i>que cospe veneno e mata</i>
+
+24
+00:02:45,295 --> 00:02:50,867
+<i>Dana Andrews disse</i>
+<i>que haviam lhe dado runas</i>
+
+25
+00:02:50,900 --> 00:02:55,639
+<i>e para passá-las de volta</i>
+<i>precisou de habilidade</i>
+
+26
+00:02:55,672 --> 00:02:58,441
+<i>mas quando mundos colidirem</i>
+
+27
+00:02:58,475 --> 00:03:01,011
+<i>disse George Pal</i>
+<i>para a noiva</i>
+
+28
+00:03:01,044 --> 00:03:05,515
+<i>eu vou lhe proporcionar</i>
+<i>fortes emoções</i>
+
+29
+00:03:05,548 --> 00:03:07,217
+<i>como um</i>
+
+30
+00:03:08,218 --> 00:03:11,187
+<i>filme de ficção científica</i>
+
+31
+00:03:13,490 --> 00:03:17,260
+<i>sessão dupla</i>
+
+32
+00:03:18,695 --> 00:03:21,698
+<i>o Dr. X</i>
+
+33
+00:03:23,500 --> 00:03:27,137
+<i>vai criar uma criatura</i>
+
+34
+00:03:28,505 --> 00:03:32,008
+<i>veja os androides lutando</i>
+
+35
+00:03:34,144 --> 00:03:37,947
+<i>Brad e Janet</i>
+
+36
+00:03:38,782 --> 00:03:42,719
+<i>Anne Francis estrelando</i>
+
+37
+00:03:44,487 --> 00:03:47,457
+<i>"Planeta Proibido"</i>
+
+38
+00:03:53,296 --> 00:03:58,201
+<i>na sessão dupla</i>
+<i>da meia-noite</i>
+
+39
+00:03:58,234 --> 00:04:00,704
+<i>No cinema</i>
+
+40
+00:04:00,737 --> 00:04:03,673
+<i>eu quero ir</i>
+
+41
+00:04:09,045 --> 00:04:14,017
+<i>à sessão dupla</i>
+<i>da meia-noite</i>
+
+42
+00:04:14,050 --> 00:04:16,519
+<i>no cinema</i>
+
+43
+00:04:16,553 --> 00:04:19,556
+<i>produzida pela RKO</i>
+
+44
+00:04:24,794 --> 00:04:29,666
+<i>na sessão dupla</i>
+<i>da meia-noite</i>
+
+45
+00:04:29,699 --> 00:04:32,535
+<i>no cinema</i>
+
+46
+00:04:32,569 --> 00:04:35,372
+<i>na última fileira</i>
+
+47
+00:04:40,644 --> 00:04:45,715
+<i>na sessão dupla</i>
+<i>da meia-noite</i>
+
+48
+00:04:45,749 --> 00:04:49,052
+<i>no cinema</i>
+
+49
+00:05:04,968 --> 00:05:06,202
+Eles estão vindo!
+
+50
+00:05:06,236 --> 00:05:08,438
+IGREJA EPISCOPAL
+DE DENTON
+
+51
+00:05:19,883 --> 00:05:23,386
+Os pais e os avós.
+A família mais próxima.
+
+52
+00:05:29,926 --> 00:05:31,361
+Está lindo!
+
+53
+00:05:39,369 --> 00:05:41,371
+Ralph, meus parabéns.
+
+54
+00:05:49,045 --> 00:05:50,413
+Parabéns!
+
+55
+00:05:51,214 --> 00:05:54,351
+Parece que nós conseguimos.
+
+56
+00:05:56,453 --> 00:05:59,622
+Não resta dúvida.
+Vocês são inseparáveis
+
+57
+00:05:59,656 --> 00:06:02,125
+desde que se conheceram
+na aula do dr. Scott.
+
+58
+00:06:02,158 --> 00:06:03,526
+Para ser sincero, Brad,
+
+59
+00:06:03,560 --> 00:06:06,329
+ela era o único motivo
+pelo qual eu ia às aulas.
+
+60
+00:06:08,398 --> 00:06:10,166
+Pessoal, está na hora.
+
+61
+00:06:10,200 --> 00:06:11,368
+Estão prontas?
+
+62
+00:06:11,401 --> 00:06:13,670
+Brad, a Betty
+vai jogar o buquê.
+
+63
+00:06:19,409 --> 00:06:21,277
+Eu peguei! Eu peguei!
+
+64
+00:06:21,311 --> 00:06:25,649
+É, garotão, parece que você
+pode ser o próximo.
+
+65
+00:06:25,682 --> 00:06:26,816
+Quem sabe?
+
+66
+00:06:27,317 --> 00:06:28,985
+Até mais, Brad.
+
+67
+00:06:31,187 --> 00:06:34,190
+É melhor irmos logo, Betty.
+Vamos, entre.
+
+68
+00:06:35,258 --> 00:06:38,762
+ELA VENCEU,
+AGORA É A VEZ DELE
+
+69
+00:06:38,795 --> 00:06:40,063
+Até mais, Brad.
+
+70
+00:06:53,743 --> 00:06:55,679
+Ah, Brad, não foi lindo?
+
+71
+00:06:55,712 --> 00:06:57,781
+A Betty não estava
+radiantemente linda?
+
+72
+00:06:57,814 --> 00:07:01,418
+Há uma hora,
+ela era apenas Betty Monroe.
+
+73
+00:07:01,451 --> 00:07:05,522
+Agora ela é
+a sra. Ralph Hapschatt.
+
+74
+00:07:08,024 --> 00:07:10,060
+Sim, Janet.
+O Ralph é um cara de sorte.
+
+75
+00:07:10,093 --> 00:07:11,094
+É.
+
+76
+00:07:12,462 --> 00:07:15,031
+Eu sempre choro
+em casamentos.
+
+77
+00:07:17,033 --> 00:07:20,203
+Todos sabem que a Betty
+é ótima cozinheira.
+
+78
+00:07:20,236 --> 00:07:21,404
+É.
+
+79
+00:07:27,110 --> 00:07:29,946
+E o Ralph deve ser promovido
+em um ou dois anos.
+
+80
+00:07:29,980 --> 00:07:31,047
+Sim.
+
+81
+00:07:31,081 --> 00:07:34,317
+DENTON
+LAR DA FELICIDADE
+
+82
+00:07:34,351 --> 00:07:36,186
+-Ei, Janet.
+-Sim, Brad?
+
+83
+00:07:38,521 --> 00:07:40,256
+Tenho uma coisa
+para lhe dizer.
+
+84
+00:07:43,193 --> 00:07:44,694
+Eu gostei muito
+
+85
+00:07:49,199 --> 00:07:50,634
+do jeito habilidoso
+
+86
+00:07:52,302 --> 00:07:56,606
+com que você venceu as outras
+mulheres e pegou o buquê.
+
+87
+00:07:56,640 --> 00:07:58,808
+Ah, Brad...
+
+88
+00:08:01,945 --> 00:08:04,381
+<i>O rio era fundo</i>
+<i>mas eu o atravessei</i>
+
+89
+00:08:05,015 --> 00:08:07,450
+<i>o futuro é nosso</i>
+<i>vamos planejá-lo</i>
+
+90
+00:08:08,151 --> 00:08:10,387
+<i>Por favor,</i>
+<i>não me peça para esquecer</i>
+
+91
+00:08:11,054 --> 00:08:12,922
+<i>tenho uma coisa a dizer</i>
+<i>que é</i>
+
+92
+00:08:12,956 --> 00:08:16,660
+<i>droga, Janet, eu te amo</i>
+
+93
+00:08:18,294 --> 00:08:20,630
+<i>a estrada era longa</i>
+<i>mas eu a percorri</i>
+
+94
+00:08:21,231 --> 00:08:23,900
+<i>há um fogo no meu coração</i>
+<i>e você o abana</i>
+
+95
+00:08:24,434 --> 00:08:26,970
+<i>se há alguém louco por você</i>
+<i>esse alguém sou eu</i>
+
+96
+00:08:27,604 --> 00:08:29,272
+<i>tenho uma coisa a dizer</i>
+<i>que é</i>
+
+97
+00:08:29,306 --> 00:08:33,443
+<i>droga, Janet, eu te amo</i>
+
+98
+00:08:34,678 --> 00:08:39,816
+<i>eis a aliança para provar</i>
+<i>que não estou brincando</i>
+
+99
+00:08:41,017 --> 00:08:45,689
+<i>existem 3 caminhos</i>
+<i>para o amor</i>
+
+100
+00:08:47,190 --> 00:08:52,028
+<i>que são:</i>
+<i>bom, mau ou medíocre</i>
+
+101
+00:08:53,263 --> 00:08:57,200
+<i>J, A, N, E, T,</i>
+<i>eu te amo muito</i>
+
+102
+00:08:59,536 --> 00:09:02,105
+<i>é mais bonito</i>
+<i>que o da Betty Monroe</i>
+
+103
+00:09:02,939 --> 00:09:05,875
+<i>agora estamos noivos</i>
+<i>e eu estou muito feliz</i>
+
+104
+00:09:05,909 --> 00:09:08,945
+<i>que você tenha conhecido</i>
+<i>a mamãe e o papai</i>
+
+105
+00:09:08,979 --> 00:09:10,580
+<i>tenho uma coisa para dizer</i>
+<i>que é</i>
+
+106
+00:09:10,613 --> 00:09:14,851
+<i>Brad, eu também</i>
+<i>sou louca por você</i>
+
+107
+00:09:16,920 --> 00:09:22,192
+<i>-ah, Brad...</i></i>
+<i><i>-ai, droga!</i></i>
+
+108
+00:09:22,225 --> 00:09:28,465
+<i>-eu sou louca</i></i>
+<i><i>-ah, Janet</i></i>
+
+109
+00:09:28,498 --> 00:09:34,771
+<i>-por você</i></i>
+<i><i>-eu também te amo</i></i>
+
+110
+00:09:34,804 --> 00:09:39,743
+<i>agora temos apenas</i>
+<i>uma coisa a fazer</i>
+
+111
+00:09:40,510 --> 00:09:43,346
+<i>ir ver o homem</i>
+<i>que fez tudo começar</i>
+
+112
+00:09:43,980 --> 00:09:46,549
+<i>quando nos conhecemos</i>
+<i>na sua prova de Ciências</i>
+
+113
+00:09:47,183 --> 00:09:49,719
+<i>eu olhei para você</i>
+<i>e entrei em pânico</i>
+
+114
+00:09:50,320 --> 00:09:52,055
+<i>tenho uma coisa para dizer</i>
+<i>que é</i>
+
+115
+00:09:52,088 --> 00:09:56,159
+<i>droga, Janet eu te amo</i>
+
+116
+00:09:57,427 --> 00:10:00,664
+<i>droga, Janet</i>
+
+117
+00:10:00,697 --> 00:10:03,800
+<i>ah, Brad, eu sou louca</i>
+
+118
+00:10:03,833 --> 00:10:06,569
+<i>droga, Janet</i>
+
+119
+00:10:06,603 --> 00:10:13,610
+<i>eu te amo</i>
+
+120
+00:10:28,725 --> 00:10:32,662
+Eu gostaria,
+se me permitirem,
+
+121
+00:10:32,696 --> 00:10:37,500
+de levá-los
+em uma estranha viagem.
+
+122
+00:10:50,580 --> 00:10:53,717
+Parecia uma noite
+bastante normal
+
+123
+00:10:53,750 --> 00:10:58,121
+quando Brad Majors e sua noiva,
+Janet Weiss,
+
+124
+00:10:58,154 --> 00:11:01,491
+dois jovens saudáveis
+e normais,
+
+125
+00:11:01,524 --> 00:11:05,362
+saíram de Denton
+naquela noite de novembro
+
+126
+00:11:05,395 --> 00:11:09,432
+para visitar
+um tal dr. Everett Scott,
+
+127
+00:11:09,466 --> 00:11:13,536
+ex-professor
+e amigo atual de ambos.
+
+128
+00:11:15,905 --> 00:11:19,743
+É verdade que havia
+nuvens de tempestade escuras,
+
+129
+00:11:19,776 --> 00:11:26,516
+nuvens negras e carregadas
+na direção na qual iam.
+
+130
+00:11:26,549 --> 00:11:30,253
+Também é verdade
+que o estepe que estavam levando
+
+131
+00:11:30,286 --> 00:11:32,756
+estava precisando de ar.
+
+132
+00:11:32,789 --> 00:11:38,028
+Mas, sendo jovens normais
+saindo para a noite,
+
+133
+00:11:38,061 --> 00:11:40,263
+eles não deixariam
+que uma tempestade
+
+134
+00:11:40,296 --> 00:11:42,432
+estragasse os planos deles.
+
+135
+00:11:44,868 --> 00:11:47,003
+Iam passar a noite fora.
+
+136
+00:11:49,072 --> 00:11:56,379
+Era uma noite da qual eles
+se lembrariam por muito tempo.
+
+137
+00:12:05,388 --> 00:12:08,058
+<i>Eu nunca fui de desistir.</i>
+
+138
+00:12:08,091 --> 00:12:11,928
+<i>Deixar o cargo antes do fim</i>
+<i>do meu mandato vai contra</i>
+
+139
+00:12:11,961 --> 00:12:14,597
+<i>todos os instintos</i>
+<i>do meu corpo.</i>
+
+140
+00:12:16,766 --> 00:12:18,234
+<i>Mas, como presidente,</i>
+
+141
+00:12:18,268 --> 00:12:22,539
+<i>tenho de colocar os interesses</i>
+<i>da América em primeiro lugar.</i>
+
+142
+00:12:24,407 --> 00:12:28,078
+<i>A América precisa</i>
+<i>de um presidente</i>
+
+143
+00:12:28,111 --> 00:12:30,847
+<i>e de um Congresso</i>
+<i>em tempo integral neste momento.</i>
+
+144
+00:12:30,880 --> 00:12:34,884
+<i>O tempo do presidente</i>
+<i>e do Congresso tem sido...</i>
+
+145
+00:12:34,918 --> 00:12:37,754
+Nossa, é a terceira motocicleta
+que passa por nós!
+
+146
+00:12:37,787 --> 00:12:40,023
+Eles realmente
+não prezam a vida.
+
+147
+00:12:40,056 --> 00:12:41,391
+Com este tempo...
+
+148
+00:12:41,424 --> 00:12:44,995
+Sim, Janet. A vida é bem barata
+para esses tipos.
+
+149
+00:12:51,835 --> 00:12:53,570
+O que houve, querido?
+
+150
+00:12:55,372 --> 00:12:58,108
+Acho que pegamos
+a estrada errada.
+
+151
+00:12:58,141 --> 00:12:59,342
+SEM SAÍDA
+
+152
+00:12:59,376 --> 00:13:02,012
+Então, de onde vieram
+aqueles motociclistas?
+
+153
+00:13:03,246 --> 00:13:05,682
+Acho que temos de voltar.
+
+154
+00:13:11,287 --> 00:13:14,424
+-Que estrondo foi esse?
+-O pneu deve ter estourado.
+
+155
+00:13:15,425 --> 00:13:19,729
+Droga, eu sabia que devia
+ter consertado o estepe!
+
+156
+00:13:19,763 --> 00:13:22,365
+Fique aqui e se aqueça.
+Eu vou buscar ajuda.
+
+157
+00:13:22,399 --> 00:13:24,601
+Para onde vai,
+no meio do nada?
+
+158
+00:13:29,606 --> 00:13:32,709
+Não passamos por um castelo
+há alguns quilômetros?
+
+159
+00:13:34,277 --> 00:13:36,179
+Talvez possamos
+telefonar de lá.
+
+160
+00:13:36,212 --> 00:13:39,082
+-Eu vou com você.
+-Não, querida.
+
+161
+00:13:39,115 --> 00:13:41,151
+Não faz sentido
+nós dois nos molharmos.
+
+162
+00:13:41,184 --> 00:13:42,719
+Eu vou com você.
+
+163
+00:13:45,288 --> 00:13:48,458
+A dona do telefone
+pode ser uma linda mulher,
+
+164
+00:13:48,491 --> 00:13:51,127
+e você pode nunca voltar.
+
+165
+00:14:18,121 --> 00:14:27,430
+ENTRE POR RISCO PRÓPRIO!
+
+166
+00:14:34,104 --> 00:14:39,442
+<i>No escuro aveludado</i>
+<i>da noite mais escura</i>
+
+167
+00:14:39,476 --> 00:14:48,785
+<i>iluminando o caminho</i>
+<i>há uma estrela guia</i>
+
+168
+00:14:49,519 --> 00:14:52,088
+<i>não importa o quê</i>
+
+169
+00:14:52,889 --> 00:15:00,864
+<i>ou quem você é</i>
+
+170
+00:15:00,897 --> 00:15:05,101
+<i>há uma luz</i>
+
+171
+00:15:05,135 --> 00:15:09,539
+<i>na casa do Frankenstein</i>
+
+172
+00:15:09,572 --> 00:15:16,546
+<i>há uma luz</i>
+
+173
+00:15:16,579 --> 00:15:20,850
+<i>queimando na lareira</i>
+
+174
+00:15:20,884 --> 00:15:24,421
+<i>há uma luz</i>
+
+175
+00:15:24,454 --> 00:15:26,423
+<i>uma luz</i>
+
+176
+00:15:26,456 --> 00:15:36,166
+<i>na escuridão</i>
+<i>da vida de cada um</i>
+
+177
+00:15:44,808 --> 00:15:52,248
+<i>a escuridão</i>
+<i>deve descer o rio</i>
+
+178
+00:15:52,282 --> 00:15:56,619
+<i>dos sonhos da noite</i>
+
+179
+00:15:57,320 --> 00:16:00,690
+<i>o fluxo lento de morfina</i>
+
+180
+00:16:00,724 --> 00:16:06,196
+<i>deixe o sol e a luz</i>
+<i>entrarem</i>
+
+181
+00:16:06,229 --> 00:16:11,601
+<i>na minha vida</i>
+
+182
+00:16:11,635 --> 00:16:19,776
+<i>na minha vida</i>
+
+183
+00:16:19,809 --> 00:16:24,214
+<i>há uma luz</i>
+
+184
+00:16:24,247 --> 00:16:28,351
+<i>na casa do Frankenstein</i>
+
+185
+00:16:28,385 --> 00:16:35,158
+<i>há uma luz</i>
+
+186
+00:16:35,191 --> 00:16:39,295
+<i>queimando na lareira</i>
+
+187
+00:16:39,329 --> 00:16:42,732
+<i>há uma luz</i>
+
+188
+00:16:42,766 --> 00:16:45,435
+<i>uma luz</i>
+
+189
+00:16:45,468 --> 00:16:57,480
+<i>na escuridão</i>
+<i>da vida de cada um</i>
+
+190
+00:16:58,114 --> 00:17:00,150
+DEPARTAMENTO DE POLÍCIA
+DECLARAÇÃO
+
+191
+00:17:01,985 --> 00:17:08,591
+Parecia que a sorte
+havia sorrido para Brad e Janet,
+
+192
+00:17:08,625 --> 00:17:12,662
+que eles haviam encontrado
+a ajuda de que precisavam.
+
+193
+00:17:13,863 --> 00:17:16,132
+Ou não teriam?
+
+194
+00:17:17,667 --> 00:17:19,469
+Brad, vamos voltar.
+
+195
+00:17:19,502 --> 00:17:21,471
+Estou com medo e com frio.
+
+196
+00:17:21,504 --> 00:17:23,506
+Só um momento, Janet.
+Talvez tenham um telefone.
+
+197
+00:17:43,326 --> 00:17:44,327
+Olá.
+
+198
+00:17:46,596 --> 00:17:49,199
+Oi, meu nome é Brad Majors.
+
+199
+00:17:50,834 --> 00:17:53,169
+Esta é a minha noiva,
+Janet Weiss.
+
+200
+00:17:53,203 --> 00:17:55,071
+Será que pode nos ajudar?
+
+201
+00:17:55,105 --> 00:17:57,674
+O nosso carro
+quebrou na estrada.
+
+202
+00:17:57,707 --> 00:17:59,943
+Tem um telefone
+que possamos usar?
+
+203
+00:18:01,378 --> 00:18:02,646
+Vocês estão molhados.
+
+204
+00:18:05,115 --> 00:18:07,283
+Sim, está chovendo.
+
+205
+00:18:09,119 --> 00:18:10,186
+Está.
+
+206
+00:18:17,394 --> 00:18:21,831
+Acho melhor vocês entrarem.
+
+207
+00:18:25,602 --> 00:18:26,970
+Você é muito gentil.
+
+208
+00:18:42,352 --> 00:18:45,455
+Brad, eu estou com medo.
+Que tipo de lugar é este?
+
+209
+00:18:45,488 --> 00:18:49,125
+Deve ser um alojamento de caça
+para excêntricos ricos.
+
+210
+00:18:55,165 --> 00:18:56,232
+Por aqui.
+
+211
+00:19:01,571 --> 00:19:03,740
+Estão dando uma festa?
+
+212
+00:19:05,875 --> 00:19:08,645
+Vocês chegaram
+numa noite especial.
+
+213
+00:19:08,678 --> 00:19:11,114
+É um dos eventos do amo.
+
+214
+00:19:11,147 --> 00:19:13,616
+Ele tem sorte.
+
+215
+00:19:13,650 --> 00:19:16,987
+Você tem sorte! Ele tem sorte!
+Eu tenho sorte!
+
+216
+00:19:17,020 --> 00:19:19,823
+Nós todos temos sorte!
+
+217
+00:19:33,403 --> 00:19:35,739
+<i>É incrível</i>
+
+218
+00:19:35,772 --> 00:19:38,608
+<i>o tempo está voando</i>
+
+219
+00:19:39,476 --> 00:19:43,713
+<i>a loucura faz suas vítimas</i>
+
+220
+00:19:44,414 --> 00:19:46,750
+<i>mas ouça bem</i>
+
+221
+00:19:46,783 --> 00:19:49,519
+<i>não por muito mais tempo</i>
+
+222
+00:19:50,654 --> 00:19:55,158
+<i>eu tenho</i>
+<i>de manter o controle</i>
+
+223
+00:19:55,191 --> 00:19:58,028
+<i>eu me lembro</i>
+
+224
+00:19:58,061 --> 00:20:01,398
+<i>de fazer a dança do tempo</i>
+
+225
+00:20:01,431 --> 00:20:03,166
+<i>bebendo</i>
+
+226
+00:20:03,199 --> 00:20:08,338
+<i>naqueles momentos</i>
+<i>em que a escuridão me dominava</i>
+
+227
+00:20:08,371 --> 00:20:11,841
+<i>e o vazio me chamava</i>
+
+228
+00:20:11,875 --> 00:20:16,513
+<i>vamos fazer a dança do tempo</i>
+<i>novamente</i>
+
+229
+00:20:17,714 --> 00:20:22,085
+<i>vamos fazer a dança do tempo</i>
+<i>novamente</i>
+
+230
+00:20:24,454 --> 00:20:26,589
+Dê um pulo
+para a esquerda...
+
+231
+00:20:28,325 --> 00:20:31,127
+<i>depois</i>
+<i>um passo para a direita</i>
+
+232
+00:20:31,161 --> 00:20:32,595
+coloque as mãos
+no quadril...
+
+233
+00:20:33,663 --> 00:20:36,366
+<i>e junte os joelhos</i>
+
+234
+00:20:36,399 --> 00:20:38,935
+<i>mas é o movimento pélvico</i>
+
+235
+00:20:38,969 --> 00:20:42,806
+<i>que leva você à loucura</i>
+
+236
+00:20:42,839 --> 00:20:47,410
+<i>vamos fazer a dança do tempo</i>
+<i>novamente</i>
+
+237
+00:20:48,478 --> 00:20:53,216
+<i>vamos fazer a dança do tempo</i>
+<i>novamente</i>
+
+238
+00:20:53,249 --> 00:20:55,452
+<i>é um sonho</i>
+
+239
+00:20:55,485 --> 00:20:58,321
+<i>ah, que a fantasia</i>
+<i>me liberte</i>
+
+240
+00:20:58,355 --> 00:21:01,091
+<i>assim não me verá</i>
+
+241
+00:21:01,124 --> 00:21:03,393
+<i>não, nem um pouco</i>
+
+242
+00:21:03,426 --> 00:21:05,962
+<i>em outra dimensão</i>
+
+243
+00:21:05,996 --> 00:21:08,965
+<i>com intenções "voyeurísticas"</i>
+
+244
+00:21:08,999 --> 00:21:14,037
+<i>isolada</i>
+<i>eu vejo tudo</i>
+
+245
+00:21:14,070 --> 00:21:16,773
+<i>com uma guinada mental</i>
+
+246
+00:21:16,806 --> 00:21:19,843
+<i>você entra</i>
+<i>na passagem do tempo</i>
+
+247
+00:21:19,876 --> 00:21:24,114
+<i>e nada voltará</i>
+<i>a ser o mesmo</i>
+
+248
+00:21:24,147 --> 00:21:27,350
+<i>você fica viajando</i>
+<i>com a sensação</i>
+
+249
+00:21:27,384 --> 00:21:30,854
+<i>como se estivesse sedado</i>
+
+250
+00:21:30,887 --> 00:21:35,392
+<i>vamos fazer a dança do tempo</i>
+<i>novamente</i>
+
+251
+00:21:36,593 --> 00:21:40,964
+<i>vamos fazer a dança do tempo</i>
+<i>novamente</i>
+
+252
+00:21:41,598 --> 00:21:44,367
+<i>eu estava andando pela rua</i>
+<i>cuidando da minha vida</i>
+
+253
+00:21:44,401 --> 00:21:47,203
+<i>quando um cara me deu</i>
+<i>uma piscada do mal</i>
+
+254
+00:21:47,237 --> 00:21:49,506
+<i>aquilo me abalou</i>
+<i>me pegou de surpresa</i>
+
+255
+00:21:49,539 --> 00:21:52,575
+<i>ele tinha uma caminhonete</i>
+<i>e os olhos do diabo</i>
+
+256
+00:21:52,609 --> 00:21:55,211
+<i>ele me olhou</i>
+<i>e eu senti uma mudança</i>
+
+257
+00:21:55,245 --> 00:21:57,814
+<i>o tempo nada significava</i>
+<i>nunca mais significou</i>
+
+258
+00:21:57,847 --> 00:22:01,618
+<i>vamos fazer a dança do tempo</i>
+<i>novamente</i>
+
+259
+00:22:03,286 --> 00:22:07,457
+<i>vamos fazer a dança do tempo</i>
+<i>novamente</i>
+
+260
+00:22:07,490 --> 00:22:09,492
+Dê um pulo
+para a esquerda.
+
+261
+00:22:11,127 --> 00:22:13,763
+<i>depois</i>
+<i>um passo para a direita</i>
+
+262
+00:22:13,797 --> 00:22:15,298
+Coloque as mãos no quadril.
+
+263
+00:22:16,499 --> 00:22:19,102
+<i>e junte os joelhos</i>
+
+264
+00:22:19,135 --> 00:22:21,671
+<i>mas é o movimento pélvico</i>
+
+265
+00:22:21,705 --> 00:22:25,408
+<i>que leva você à loucura</i>
+
+266
+00:22:25,442 --> 00:22:30,013
+<i>vamos fazer a dança do tempo</i>
+<i>novamente</i>
+
+267
+00:22:31,081 --> 00:22:35,518
+<i>vamos fazer a dança do tempo</i>
+<i>novamente</i>
+
+268
+00:22:53,837 --> 00:22:58,174
+<i>vamos fazer a dança do tempo</i>
+<i>novamente</i>
+
+269
+00:22:59,042 --> 00:23:03,246
+<i>vamos fazer a dança do tempo</i>
+<i>novamente</i>
+
+270
+00:23:03,279 --> 00:23:04,981
+Dê um pulo para a esquerda.
+
+271
+00:23:06,783 --> 00:23:09,452
+<i>depois</i>
+<i>um passo para a direita</i>
+
+272
+00:23:09,486 --> 00:23:11,755
+Coloque as mãos no quadril.
+
+273
+00:23:11,788 --> 00:23:14,691
+<i>e junte os joelhos</i>
+
+274
+00:23:14,724 --> 00:23:17,394
+<i>mas é o movimento pélvico</i>
+
+275
+00:23:17,427 --> 00:23:20,897
+<i>que leva você à loucura</i>
+
+276
+00:23:20,930 --> 00:23:25,435
+<i>vamos fazer a dança do tempo</i>
+<i>novamente</i>
+
+277
+00:23:26,636 --> 00:23:31,308
+<i>vamos fazer a dança do tempo</i>
+<i>novamente</i>
+
+278
+00:23:43,086 --> 00:23:44,754
+Diga alguma coisa.
+
+279
+00:23:45,889 --> 00:23:49,526
+Oi, vocês sabem
+como dançar Madison?
+
+280
+00:23:53,897 --> 00:23:56,933
+Brad, por favor,
+vamos sair daqui.
+
+281
+00:23:56,967 --> 00:23:59,002
+Pelo amor de Deus,
+controle-se.
+
+282
+00:23:59,035 --> 00:24:01,304
+Este lugar
+não me parece saudável.
+
+283
+00:24:01,338 --> 00:24:03,073
+É apenas uma festa, Janet.
+
+284
+00:24:03,106 --> 00:24:04,507
+Quero ir embora.
+
+285
+00:24:04,541 --> 00:24:07,010
+Não podemos ir
+até eu usar o telefone.
+
+286
+00:24:07,043 --> 00:24:08,678
+Então, peça ao mordomo
+ou a alguém.
+
+287
+00:24:08,712 --> 00:24:10,080
+Um minuto, Janet.
+
+288
+00:24:10,113 --> 00:24:12,382
+Não queremos interferir
+nas comemorações.
+
+289
+00:24:12,415 --> 00:24:14,684
+Isto não é
+a Câmara do Comércio, Brad.
+
+290
+00:24:14,718 --> 00:24:17,454
+Devem ser estrangeiros com
+costumes diferentes dos nossos.
+
+291
+00:24:17,487 --> 00:24:20,623
+Talvez façam
+outra dança folclórica.
+
+292
+00:24:22,359 --> 00:24:25,161
+Estou com frio, molhada
+e morrendo de medo.
+
+293
+00:24:25,195 --> 00:24:28,198
+Eu estou aqui,
+não há com que se preocupar.
+
+294
+00:24:33,136 --> 00:24:34,904
+<i>Como vão?</i>
+
+295
+00:24:34,938 --> 00:24:37,073
+<i>vejo que conheceram</i>
+<i>o meu</i>
+
+296
+00:24:37,107 --> 00:24:40,410
+<i>faz-tudo fiel</i>
+
+297
+00:24:40,977 --> 00:24:43,480
+<i>ele está um pouco</i>
+<i>desapontado</i>
+
+298
+00:24:43,513 --> 00:24:46,383
+<i>porque quando bateram</i>
+
+299
+00:24:46,416 --> 00:24:49,152
+<i>ele achou</i>
+<i>que fosse o baleiro</i>
+
+300
+00:24:51,221 --> 00:24:53,189
+<i>não se espantem</i>
+
+301
+00:24:53,223 --> 00:24:55,492
+<i>com a minha aparência</i>
+
+302
+00:24:55,525 --> 00:24:59,062
+<i>não julguem um livro</i>
+<i>pela capa</i>
+
+303
+00:24:59,095 --> 00:25:03,667
+<i>eu não sou muito homem</i>
+<i>à luz do dia</i>
+
+304
+00:25:03,700 --> 00:25:08,004
+<i>mas à noite</i>
+<i>sou um amante e tanto</i>
+
+305
+00:25:08,038 --> 00:25:11,041
+<i>sou apenas</i>
+<i>um doce travesti</i>
+
+306
+00:25:13,109 --> 00:25:20,483
+<i>de Transexual, Transilvânia</i>
+
+307
+00:25:21,918 --> 00:25:25,855
+<i>deixem-me lhes mostrar por aí</i>
+<i>Talvez colocar uma música</i>
+
+308
+00:25:25,889 --> 00:25:27,290
+CONVENÇÃO ANUAL
+DE TRANSILVANIANOS
+
+309
+00:25:27,324 --> 00:25:30,093
+<i>vocês dois</i>
+<i>parecem ser bem bacanas</i>
+
+310
+00:25:30,126 --> 00:25:33,396
+<i>mas se quiserem algo visual</i>
+
+311
+00:25:33,430 --> 00:25:35,699
+<i>que não seja muito abissal</i>
+
+312
+00:25:35,732 --> 00:25:39,769
+<i>podemos assistir a um filme</i>
+<i>antigo de Steve Reeves</i>
+
+313
+00:25:39,803 --> 00:25:43,139
+Que bom que está em casa!
+
+314
+00:25:44,107 --> 00:25:46,176
+Podemos usar o telefone?
+
+315
+00:25:46,676 --> 00:25:47,944
+Estamos
+com um pouco de pressa.
+
+316
+00:25:47,978 --> 00:25:49,212
+Certo.
+
+317
+00:25:49,245 --> 00:25:52,983
+Diremos onde estamos
+e voltaremos para o carro.
+
+318
+00:25:53,016 --> 00:25:54,985
+Prazer em conhecê-lo,
+dr. Frank.
+
+319
+00:25:55,018 --> 00:25:57,320
+Não queremos causar
+preocupações.
+
+320
+00:25:57,354 --> 00:26:00,724
+<i>foram pegos de surpresa</i>
+<i>por um pneu furado</i>
+
+321
+00:26:00,757 --> 00:26:02,993
+<i>o que acham disso?</i>
+
+322
+00:26:03,026 --> 00:26:06,496
+<i>amores</i>
+<i>não entrem em pânico</i>
+
+323
+00:26:06,529 --> 00:26:11,735
+<i>à luz da noite</i>
+<i>tudo parecerá bem</i>
+
+324
+00:26:11,768 --> 00:26:15,438
+<i>eu chamarei</i>
+<i>um mecânico satânico</i>
+
+325
+00:26:15,472 --> 00:26:18,842
+<i>sou apenas</i>
+<i>um doce travesti</i>
+
+326
+00:26:20,910 --> 00:26:28,418
+<i>de Transexual, Transilvânia</i>
+
+327
+00:26:29,686 --> 00:26:32,022
+<i>por que não passam</i>
+<i>a noite aqui?</i>
+
+328
+00:26:32,055 --> 00:26:33,089
+<i>noite</i>
+
+329
+00:26:33,123 --> 00:26:34,524
+<i>ou ficam para o jantar?</i>
+
+330
+00:26:34,557 --> 00:26:35,592
+<i>jantar</i>
+
+331
+00:26:35,625 --> 00:26:39,162
+<i>eu poderia lhes mostrar</i>
+<i>minha obsessão favorita</i>
+
+332
+00:26:39,195 --> 00:26:41,831
+<i>venho fazendo um homem</i>
+
+333
+00:26:41,865 --> 00:26:44,901
+<i>com cabelos loiros</i>
+<i>e bronzeado</i>
+
+334
+00:26:44,934 --> 00:26:48,405
+<i>ele é bom</i>
+<i>para aliviar a minha tensão</i>
+
+335
+00:26:48,438 --> 00:26:51,508
+<i>sou apenas</i>
+<i>um doce travesti</i>
+
+336
+00:26:53,643 --> 00:27:00,950
+<i>de Transexual, Transilvânia</i>
+
+337
+00:27:02,185 --> 00:27:04,988
+<i>sou apenas</i>
+<i>um doce travesti</i>
+
+338
+00:27:05,021 --> 00:27:07,157
+<i>um doce travesti</i>
+
+339
+00:27:07,190 --> 00:27:09,793
+<i>de Transexual</i>
+
+340
+00:27:09,826 --> 00:27:15,265
+<i>Transilvânia</i>
+
+341
+00:27:17,334 --> 00:27:20,303
+<i>venham até o laboratório</i>
+
+342
+00:27:20,337 --> 00:27:23,807
+<i>e vejam o que tenho lá</i>
+
+343
+00:27:23,840 --> 00:27:28,178
+<i>vejo que vocês estão</i>
+<i>tremendo de expecta...</i>
+
+344
+00:27:30,113 --> 00:27:31,381
+<i>...tiva</i>
+
+345
+00:27:31,414 --> 00:27:34,751
+<i>mas talvez a chuva</i>
+
+346
+00:27:34,784 --> 00:27:37,487
+<i>não seja a culpada</i>
+
+347
+00:27:38,455 --> 00:27:41,458
+<i>então, removerei a causa</i>
+
+348
+00:27:45,362 --> 00:27:47,297
+<i>mas não o sintoma</i>
+
+349
+00:28:00,944 --> 00:28:02,078
+Obrigada.
+
+350
+00:28:05,081 --> 00:28:06,316
+Muito obrigado.
+
+351
+00:28:07,651 --> 00:28:10,720
+Brad!
+
+352
+00:28:10,754 --> 00:28:12,055
+Está tudo bem, Janet.
+
+353
+00:28:12,088 --> 00:28:14,691
+Na hora certa,
+puxaremos os ases.
+
+354
+00:28:16,960 --> 00:28:18,395
+Devagar, devagar.
+
+355
+00:28:18,428 --> 00:28:20,563
+Isso é bom demais
+para se apressar.
+
+356
+00:28:20,597 --> 00:28:22,632
+Oi, meu nome
+é Brad Majors
+
+357
+00:28:22,666 --> 00:28:25,402
+e esta é minha noiva,
+Janet Weiss.
+
+358
+00:28:29,539 --> 00:28:31,941
+-Você é?
+-Têm sorte
+
+359
+00:28:31,975 --> 00:28:34,678
+de terem sido convidados
+ao laboratório do Frank.
+
+360
+00:28:34,711 --> 00:28:38,181
+Algumas pessoas fariam
+qualquer coisa pelo privilégio.
+
+361
+00:28:38,214 --> 00:28:39,949
+Pessoas como você?
+
+362
+00:28:39,983 --> 00:28:42,285
+Eu já vi.
+
+363
+00:28:47,390 --> 00:28:50,493
+Venham.
+O amo não gosta de esperar.
+
+364
+00:28:51,428 --> 00:28:52,729
+Anda!
+
+365
+00:29:08,311 --> 00:29:09,412
+Ele é...
+
+366
+00:29:09,446 --> 00:29:12,215
+Quer dizer,
+o Frank é seu marido?
+
+367
+00:29:12,248 --> 00:29:14,484
+O amo ainda não é casado.
+
+368
+00:29:14,517 --> 00:29:19,022
+E acho que nunca o será.
+Somos apenas seus serventes.
+
+369
+00:30:04,134 --> 00:30:05,135
+Magenta.
+
+370
+00:30:06,403 --> 00:30:07,404
+Columbia.
+
+371
+00:30:08,438 --> 00:30:10,507
+Vão ajudar o Riff Raff.
+
+372
+00:30:12,709 --> 00:30:14,511
+Eu vou entreter...
+
+373
+00:30:19,582 --> 00:30:20,717
+Brad Majors.
+
+374
+00:30:20,750 --> 00:30:23,620
+-Minha noiva, Janet Veiss.
+-Weiss.
+
+375
+00:30:23,653 --> 00:30:24,888
+Weiss.
+
+376
+00:30:27,824 --> 00:30:29,693
+<i>Enchanté.</i>
+
+377
+00:30:29,726 --> 00:30:35,231
+Que roupas íntimas
+mais charmosas vocês têm!
+
+378
+00:30:35,265 --> 00:30:39,002
+Tomem, vistam isso.
+
+379
+00:30:39,035 --> 00:30:43,340
+Farão com que se sintam
+menos vulneráveis.
+
+380
+00:30:44,407 --> 00:30:47,077
+Não recebemos visitas
+com frequência.
+
+381
+00:30:47,110 --> 00:30:50,246
+Muito menos
+oferecemos nossa hospitalidade.
+
+382
+00:30:50,280 --> 00:30:51,648
+Hospitalidade?
+
+383
+00:30:51,681 --> 00:30:55,318
+Eu só queria
+usar seu telefone, droga!
+
+384
+00:30:55,352 --> 00:30:57,754
+Um pedido razoável,
+que você optou por ignorar.
+
+385
+00:30:57,787 --> 00:31:00,390
+-Brad, não seja ingrato.
+-Ingrato?
+
+386
+00:31:01,858 --> 00:31:04,027
+Como você é forte, Brad.
+
+387
+00:31:04,060 --> 00:31:06,963
+Um exemplo perfeito
+de masculinidade.
+
+388
+00:31:06,997 --> 00:31:09,566
+Tão dominante!
+
+389
+00:31:12,369 --> 00:31:15,105
+Você deve ter
+muito orgulho dele, Janet.
+
+390
+00:31:15,138 --> 00:31:17,707
+Sim, tenho.
+
+391
+00:31:19,743 --> 00:31:22,045
+Você tem tatuagens, Brad?
+
+392
+00:31:22,078 --> 00:31:24,247
+-Claro que não.
+-Bem...
+
+393
+00:31:24,280 --> 00:31:25,448
+E você?
+
+394
+00:31:25,482 --> 00:31:28,985
+Está tudo pronto, amo.
+
+395
+00:31:29,019 --> 00:31:31,821
+Estamos apenas
+aguardando suas ordens.
+
+396
+00:31:40,330 --> 00:31:44,601
+Hoje, meus convencionalistas
+pouco convencionais,
+
+397
+00:31:45,602 --> 00:31:51,574
+vocês testemunharão um novo
+avanço na pesquisa bioquímica.
+
+398
+00:31:51,608 --> 00:31:55,912
+E o paraíso será meu!
+
+399
+00:32:00,617 --> 00:32:03,153
+A forma com que tudo aconteceu
+foi estranha.
+
+400
+00:32:03,186 --> 00:32:07,490
+De repente dá um estalo.
+
+401
+00:32:08,958 --> 00:32:12,095
+Todas as peças
+parecem se encaixar.
+
+402
+00:32:12,128 --> 00:32:16,333
+Como você foi burro!
+Que idiota!
+
+403
+00:32:16,366 --> 00:32:19,035
+A resposta estava ali
+o tempo todo.
+
+404
+00:32:19,069 --> 00:32:24,207
+Foi preciso um pequeno acidente
+para que acontecesse.
+
+405
+00:32:25,208 --> 00:32:26,443
+Um acidente!
+
+406
+00:32:26,476 --> 00:32:27,477
+Um acidente.
+
+407
+00:32:27,510 --> 00:32:30,613
+E foi assim
+que descobri o segredo,
+
+408
+00:32:30,647 --> 00:32:34,017
+o ingrediente elusivo,
+
+409
+00:32:34,050 --> 00:32:39,656
+aquela faísca
+que é o sopro da vida.
+
+410
+00:32:42,826 --> 00:32:48,531
+Sim, eu tenho
+esse conhecimento.
+
+411
+00:32:50,233 --> 00:32:55,739
+Eu guardo
+o segredo da vida em si.
+
+412
+00:33:11,488 --> 00:33:16,693
+Sabem, vocês têm sorte,
+pois esta noite
+
+413
+00:33:16,726 --> 00:33:21,231
+é a noite
+em que minha bela criatura
+
+414
+00:33:21,264 --> 00:33:24,301
+está destinada a nascer.
+
+415
+00:33:49,025 --> 00:33:50,327
+Iniciar!
+
+416
+00:34:02,205 --> 00:34:05,709
+Ligue os interruptores
+do oscilador sônico.
+
+417
+00:34:11,348 --> 00:34:17,988
+E aumente a entrada de energia
+do reator mais 3 pontos.
+
+418
+00:34:40,243 --> 00:34:43,013
+-Brad!
+-Está tudo bem, Janet.
+
+419
+00:36:31,788 --> 00:36:32,922
+Rocky!
+
+420
+00:36:38,294 --> 00:36:42,732
+<i>A espada de Dâmocles está</i>
+<i>pendurada sobre minha cabeça</i>
+
+421
+00:36:44,234 --> 00:36:48,738
+<i>tenho a impressão</i>
+<i>de que alguém vai cortar a corda</i>
+
+422
+00:36:51,975 --> 00:36:56,546
+<i>ai de mim</i>
+<i>minha vida é uma tristeza</i>
+
+423
+00:36:56,579 --> 00:36:59,482
+<i>ah, não conseguem ver</i>
+
+424
+00:36:59,516 --> 00:37:03,320
+<i>que estou indo</i>
+<i>para o fundo do poço?</i>
+
+425
+00:37:05,655 --> 00:37:09,426
+<i>eu acordei esta manhã</i>
+<i>quando caí da cama</i>
+
+426
+00:37:09,459 --> 00:37:11,494
+<i>isso não é crime</i>
+
+427
+00:37:11,528 --> 00:37:15,432
+<i>sair dos meus sonhos</i>
+<i>foi um sentimento terrível</i>
+
+428
+00:37:15,465 --> 00:37:17,567
+<i>isso não é crime</i>
+
+429
+00:37:17,600 --> 00:37:20,637
+<i>meu alto é baixo</i>
+
+430
+00:37:20,670 --> 00:37:23,873
+<i>estou vestido</i>
+<i>e não tenho para onde ir</i>
+
+431
+00:37:23,907 --> 00:37:31,281
+<i>só sei que estou indo</i>
+<i>para o fundo do poço</i>
+
+432
+00:37:33,616 --> 00:37:35,719
+<i>isso não é crime</i>
+
+433
+00:37:36,486 --> 00:37:38,621
+<i>isso não é crime</i>
+
+434
+00:37:39,556 --> 00:37:41,958
+<i>isso não é crime</i>
+
+435
+00:37:41,992 --> 00:37:43,860
+<i>isso não é crime</i>
+
+436
+00:37:44,861 --> 00:37:48,398
+<i>a espada de Dâmocles está</i>
+<i>pendurada sobre minha cabeça</i>
+
+437
+00:37:48,431 --> 00:37:50,767
+<i>isso não é crime</i>
+
+438
+00:37:50,800 --> 00:37:54,471
+<i>e tenho a impressão</i>
+<i>de que alguém vai cortar a corda</i>
+
+439
+00:37:54,504 --> 00:37:56,873
+<i>isso não é crime</i>
+
+440
+00:37:56,906 --> 00:37:59,909
+<i>ai de mim</i>
+
+441
+00:37:59,943 --> 00:38:02,979
+<i>minha vida é um mistério</i>
+
+442
+00:38:03,013 --> 00:38:05,982
+<i>vocês não conseguem ver</i>
+
+443
+00:38:06,016 --> 00:38:10,887
+<i>que eu estou indo</i>
+<i>para o fundo do poço?</i>
+
+444
+00:38:12,589 --> 00:38:14,891
+<i>isso não é crime</i>
+
+445
+00:38:15,492 --> 00:38:17,894
+<i>isso não é crime</i>
+
+446
+00:38:18,395 --> 00:38:21,598
+<i>isso não é crime</i>
+
+447
+00:38:24,267 --> 00:38:26,836
+<i>isso não é crime</i>
+
+448
+00:38:27,337 --> 00:38:29,773
+<i>isso não é crime</i>
+
+449
+00:38:30,273 --> 00:38:34,711
+<i>isso não é crime</i>
+
+450
+00:38:37,547 --> 00:38:39,582
+Por favor!
+
+451
+00:38:39,616 --> 00:38:43,053
+Isso não é jeito de se comportar
+no seu primeiro dia.
+
+452
+00:38:45,555 --> 00:38:50,694
+Mas, como você é
+de uma beleza excepcional,
+
+453
+00:38:50,727 --> 00:38:53,129
+estou disposto a perdoá-lo.
+
+454
+00:38:59,002 --> 00:39:01,137
+Eu adoro o sucesso!
+
+455
+00:39:01,171 --> 00:39:03,106
+Ele é uma prova
+da sua genialidade, amo.
+
+456
+00:39:03,139 --> 00:39:04,074
+Sim.
+
+457
+00:39:04,107 --> 00:39:05,976
+-Um triunfo da sua astúcia.
+-Sim.
+
+458
+00:39:06,009 --> 00:39:07,610
+Ficou legal.
+
+459
+00:39:11,581 --> 00:39:12,749
+Legal?
+
+460
+00:39:15,752 --> 00:39:17,153
+Legal?
+
+461
+00:39:18,688 --> 00:39:21,224
+Acho que você pode
+se esforçar mais.
+
+462
+00:39:21,257 --> 00:39:22,459
+Venha.
+
+463
+00:39:25,695 --> 00:39:30,066
+Então, Brad e Janet,
+o que acharam dele?
+
+464
+00:39:30,100 --> 00:39:35,672
+Bem, eu não gosto de homens
+com muitos músculos.
+
+465
+00:39:37,674 --> 00:39:40,110
+Eu não o fiz para você!
+
+466
+00:39:41,111 --> 00:39:45,682
+Ele tem o selo de qualidade
+Charles Atlas.
+
+467
+00:39:55,992 --> 00:40:00,964
+<i>Um fracote de 45 quilos</i>
+
+468
+00:40:01,898 --> 00:40:07,804
+<i>ficará com areia no rosto</i>
+<i>quando derrubado ao chão</i>
+
+469
+00:40:08,872 --> 00:40:14,544
+<i>mas logo, na academia</i>
+<i>com ar determinado</i>
+
+470
+00:40:15,578 --> 00:40:17,914
+<i>o suor dos seus poros</i>
+
+471
+00:40:17,947 --> 00:40:20,183
+FELIZ ANIVERSÁRIO, ROCKY
+<i>enquanto ele luta</i>
+
+472
+00:40:20,216 --> 00:40:24,220
+<i>pela sua causa</i>
+
+473
+00:40:24,254 --> 00:40:26,656
+<i>fará com que ele brilhe</i>
+
+474
+00:40:28,258 --> 00:40:29,926
+<i>e cintile</i>
+
+475
+00:40:29,959 --> 00:40:40,270
+<i>e com massagens</i>
+<i>e um pouco de vapor</i>
+
+476
+00:40:42,839 --> 00:40:48,445
+<i>ele ficará rosado</i>
+<i>e bastante limpo</i>
+
+477
+00:40:48,478 --> 00:40:53,216
+<i>ele será um homem forte</i>
+
+478
+00:40:54,017 --> 00:40:55,051
+<i>meu amor</i>
+
+479
+00:40:55,085 --> 00:40:59,956
+<i>mas será o homem errado</i>
+
+480
+00:40:59,990 --> 00:41:03,760
+<i>vai comer bem</i>
+<i>com bastante proteína</i>
+
+481
+00:41:04,361 --> 00:41:06,596
+<i>e engolirá ovos crus</i>
+
+482
+00:41:06,629 --> 00:41:11,968
+<i>tentará desenvolver os ombros</i>
+<i>peito, braços e pernas</i>
+
+483
+00:41:12,002 --> 00:41:16,906
+<i>um esforço desses, se ao menos</i>
+<i>soubesse do meu plano</i>
+
+484
+00:41:16,940 --> 00:41:20,610
+<i>em apenas 7 dias</i>
+
+485
+00:41:20,644 --> 00:41:28,318
+<i>posso transformá-lo</i>
+<i>em um homem</i>
+
+486
+00:41:28,351 --> 00:41:31,287
+<i>ele fará flexões</i>
+<i>e elevações na barra</i>
+
+487
+00:41:31,321 --> 00:41:33,857
+<i>fará agachamentos</i>
+<i>e levantamento de peso</i>
+
+488
+00:41:33,890 --> 00:41:38,928
+<i>ele acha que tensão dinâmica</i>
+<i>tem de ser trabalho árduo</i>
+
+489
+00:41:38,962 --> 00:41:44,134
+<i>uma vida tão estressante</i>
+<i>não consigo entender</i>
+
+490
+00:41:44,167 --> 00:41:47,304
+<i>quando em apenas 7 dias</i>
+
+491
+00:41:47,337 --> 00:41:49,039
+<i>meu amor</i>
+
+492
+00:41:49,072 --> 00:41:55,845
+<i>posso transformá-lo</i>
+<i>em um homem</i>
+
+493
+00:41:57,213 --> 00:42:00,150
+CONGELAMENTO
+
+494
+00:42:01,785 --> 00:42:03,219
+Eddie!
+
+495
+00:42:23,907 --> 00:42:26,810
+<i>O que aconteceu</i>
+<i>com os sábados à noite</i>
+
+496
+00:42:26,843 --> 00:42:29,679
+<i>quando nos arrumávamos</i>
+<i>e nos sentíamos bem?</i>
+
+497
+00:42:29,713 --> 00:42:32,682
+<i>não é mais a mesma coisa</i>
+<i>desde que a luz cósmica</i>
+
+498
+00:42:32,716 --> 00:42:35,986
+<i>entrou na minha vida</i>
+<i>e eu achei que fosse divino</i>
+
+499
+00:42:36,019 --> 00:42:38,621
+<i>eu costumava dar uma volta</i>
+<i>com uma gata</i>
+
+500
+00:42:38,655 --> 00:42:41,558
+<i>E ouvia as músicas no rádio</i>
+
+501
+00:42:41,591 --> 00:42:44,561
+<i>um saxofone tocava</i>
+<i>num show de rock'n'roll</i>
+
+502
+00:42:44,594 --> 00:42:46,129
+<i>íamos para o banco de trás</i>
+
+503
+00:42:46,162 --> 00:42:49,499
+<i>e nos divertíamos muito</i>
+
+504
+00:42:49,532 --> 00:42:52,469
+<i>coisinha sexy</i>
+<i>abençoe minha alma</i>
+
+505
+00:42:52,502 --> 00:42:55,405
+<i>eu realmente amo</i>
+<i>o rock'n'roll</i>
+
+506
+00:42:55,438 --> 00:42:58,274
+<i>coisinha sexy</i>
+<i>abençoe minha alma</i>
+
+507
+00:42:58,308 --> 00:43:01,144
+<i>eu realmente amo</i>
+<i>o rock'n'roll</i>
+
+508
+00:43:01,177 --> 00:43:04,014
+<i>coisinha sexy</i>
+<i>abençoe minha alma</i>
+
+509
+00:43:04,047 --> 00:43:07,083
+<i>eu realmente amo</i>
+<i>o rock'n'roll</i>
+
+510
+00:43:07,117 --> 00:43:09,953
+<i>coisinha sexy</i>
+<i>abençoe minha alma</i>
+
+511
+00:43:09,986 --> 00:43:13,123
+<i>eu realmente amo</i>
+<i>o rock'n'roll</i>
+
+512
+00:43:20,463 --> 00:43:21,631
+Ótima festa.
+
+513
+00:43:27,637 --> 00:43:30,473
+<i>minha cabeça ficava zonza</i>
+<i>com o perfume que eu sentia</i>
+
+514
+00:43:30,507 --> 00:43:33,543
+<i>minha mão brincava</i>
+<i>no cinto branco de plástico dela</i>
+
+515
+00:43:33,576 --> 00:43:36,613
+<i>sentia o gosto do batom</i>
+<i>e me derretia</i>
+
+516
+00:43:36,646 --> 00:43:39,749
+<i>ela sussurrava no meu ouvido</i>
+<i>esta noite seria minha</i>
+
+517
+00:43:39,783 --> 00:43:42,485
+<i>voltava para a frente</i>
+<i>e passava óleo no cabelo</i>
+
+518
+00:43:42,519 --> 00:43:45,255
+<i>Buddy Holly estava cantando</i>
+<i>sua última canção</i>
+
+519
+00:43:45,288 --> 00:43:48,258
+<i>abraçado à sua menina</i>
+<i>você tentava cantar junto</i>
+
+520
+00:43:48,291 --> 00:43:49,559
+<i>você se sentia bem</i>
+
+521
+00:43:49,592 --> 00:43:53,063
+<i>você se divertia</i>
+
+522
+00:43:53,096 --> 00:43:55,965
+<i>coisinha sexy</i>
+<i>abençoe minha alma</i>
+
+523
+00:43:55,999 --> 00:43:58,702
+<i>eu realmente amo</i>
+<i>o rock'n'roll</i>
+
+524
+00:43:58,735 --> 00:44:01,705
+<i>coisinha sexy</i>
+<i>abençoe minha alma</i>
+
+525
+00:44:01,738 --> 00:44:04,708
+<i>eu realmente amo</i>
+<i>o rock'n'roll</i>
+
+526
+00:44:04,741 --> 00:44:07,711
+<i>coisinha sexy</i>
+<i>abençoe minha alma</i>
+
+527
+00:44:07,744 --> 00:44:10,447
+<i>eu realmente amo</i>
+<i>o rock'n'roll</i>
+
+528
+00:44:10,480 --> 00:44:13,416
+<i>coisinha sexy</i>
+<i>abençoe minha alma</i>
+
+529
+00:44:13,450 --> 00:44:16,486
+<i>eu realmente amo</i>
+<i>o rock'n'roll</i>
+
+530
+00:44:28,264 --> 00:44:31,267
+<i>coisinha sexy</i>
+<i>abençoe minha alma</i>
+
+531
+00:44:31,301 --> 00:44:34,104
+<i>eu realmente amo</i>
+<i>o rock'n'roll</i>
+
+532
+00:44:34,137 --> 00:44:36,806
+<i>coisinha sexy</i>
+<i>abençoe minha alma</i>
+
+533
+00:44:36,840 --> 00:44:39,676
+<i>eu realmente amo</i>
+<i>o rock'n'roll</i>
+
+534
+00:44:39,709 --> 00:44:42,379
+<i>coisinha sexy</i>
+<i>abençoe minha alma</i>
+
+535
+00:44:42,412 --> 00:44:45,448
+<i>Eu realmente amo</i>
+<i>o rock'n'roll</i>
+
+536
+00:44:45,482 --> 00:44:48,051
+<i>coisinha sexy</i>
+<i>abençoe minha alma</i>
+
+537
+00:44:48,084 --> 00:44:51,054
+<i>eu realmente amo</i>
+<i>o rock'n'roll</i>
+
+538
+00:44:51,087 --> 00:44:53,957
+<i>coisinha sexy</i>
+<i>abençoe minha alma</i>
+
+539
+00:44:53,990 --> 00:44:56,893
+<i>eu realmente amo</i>
+<i>o rock'n'roll</i>
+
+540
+00:44:56,926 --> 00:44:59,629
+<i>coisinha sexy</i>
+<i>abençoe minha alma</i>
+
+541
+00:44:59,663 --> 00:45:02,632
+<i>eu realmente amo</i>
+<i>o rock'n'roll</i>
+
+542
+00:45:02,666 --> 00:45:05,402
+<i>coisinha sexy</i>
+<i>abençoe minha alma</i>
+
+543
+00:45:05,435 --> 00:45:08,571
+<i>eu realmente amo</i>
+<i>o rock'n'roll</i>
+
+544
+00:45:08,605 --> 00:45:11,408
+<i>coisinha sexy</i>
+<i>abençoe minha alma</i>
+
+545
+00:45:11,441 --> 00:45:15,612
+<i>eu realmente amo</i>
+<i>o rock'n'roll</i>
+
+546
+00:45:46,476 --> 00:45:48,712
+Este saiu das trevas.
+
+547
+00:45:58,588 --> 00:45:59,622
+Rocky!
+
+548
+00:46:08,832 --> 00:46:10,767
+Não fique chateado.
+
+549
+00:46:12,969 --> 00:46:15,005
+Eu o matei por piedade.
+
+550
+00:46:16,072 --> 00:46:19,309
+Ele tinha um certo
+charme ingênuo,
+
+551
+00:46:19,342 --> 00:46:21,344
+mas não tinha músculos.
+
+552
+00:46:24,447 --> 00:46:30,120
+<i>mas um deltoide e um bíceps</i>
+
+553
+00:46:30,153 --> 00:46:35,692
+<i>uma virilha quente</i>
+<i>e um tríceps</i>
+
+554
+00:46:35,725 --> 00:46:37,360
+<i>fazem com que eu...</i>
+
+555
+00:46:39,229 --> 00:46:40,563
+<i>trema</i>
+
+556
+00:46:40,597 --> 00:46:47,337
+<i>fazem com que queira pegar</i>
+<i>Charles Atlas pela mão</i>
+
+557
+00:46:47,370 --> 00:46:50,140
+<i>em apenas 7 dias</i>
+
+558
+00:46:50,173 --> 00:46:51,274
+<i>meu amor</i>
+
+559
+00:46:51,308 --> 00:46:57,847
+<i>posso transformá-lo</i>
+<i>em um homem</i>
+
+560
+00:46:59,349 --> 00:47:03,186
+<i>eu não quero a discórdia</i>
+
+561
+00:47:04,921 --> 00:47:09,426
+<i>apenas tensão dinâmica</i>
+
+562
+00:47:10,760 --> 00:47:15,332
+<i>eu sou fã de músculos</i>
+
+563
+00:47:15,365 --> 00:47:18,535
+<i>em apenas 7 dias</i>
+
+564
+00:47:18,568 --> 00:47:25,041
+<i>posso transformá-lo</i>
+<i>em um homem</i>
+
+565
+00:47:25,075 --> 00:47:29,412
+<i>entenda, se puder</i>
+
+566
+00:47:29,446 --> 00:47:32,349
+<i>em apenas 7 dias</i>
+
+567
+00:47:32,382 --> 00:47:37,487
+<i>posso transformá-lo</i>
+<i>em um homem</i>
+
+568
+00:48:09,853 --> 00:48:14,024
+Há pessoas que dizem
+que a vida é uma ilusão
+
+569
+00:48:14,057 --> 00:48:17,293
+e que a realidade é apenas
+uma criação da imaginação.
+
+570
+00:48:17,327 --> 00:48:21,798
+Se for verdade, então Brad
+e Janet estavam seguros.
+
+571
+00:48:21,831 --> 00:48:30,040
+Porém, a partida do anfitrião
+e de sua criação
+
+572
+00:48:30,073 --> 00:48:33,843
+para a reclusão
+da sombria suíte nupcial
+
+573
+00:48:33,877 --> 00:48:38,682
+deixou-os apreensivos
+e inquietos,
+
+574
+00:48:38,715 --> 00:48:41,918
+sensação que crescia na medida
+em que os outros convidados
+
+575
+00:48:41,951 --> 00:48:46,890
+se retiraram e eles foram
+levados para quartos separados.
+
+576
+00:49:25,428 --> 00:49:26,529
+Quem é?
+
+577
+00:49:26,563 --> 00:49:27,998
+Quem está aí?
+
+578
+00:49:31,501 --> 00:49:32,836
+Sou eu, Janet.
+
+579
+00:49:32,869 --> 00:49:35,939
+Brad, querido, entre.
+
+580
+00:49:38,508 --> 00:49:39,943
+Ah, Brad.
+
+581
+00:49:41,845 --> 00:49:43,747
+Sim, meu querido,
+mas e se...
+
+582
+00:49:43,780 --> 00:49:46,349
+Está tudo bem, Janet.
+Vai ficar tudo bem.
+
+583
+00:49:46,383 --> 00:49:48,952
+Espero que sim, querido.
+
+584
+00:49:51,454 --> 00:49:53,323
+É você!
+
+585
+00:49:53,356 --> 00:49:56,626
+Temo que sim, Janet.
+Mas não é gostoso?
+
+586
+00:49:56,660 --> 00:49:59,496
+Seu animal!
+Seu monstro!
+
+587
+00:49:59,529 --> 00:50:01,498
+O que você fez com o Brad?
+
+588
+00:50:01,531 --> 00:50:04,501
+Bem, nada.
+Você acha que eu deveria?
+
+589
+00:50:04,534 --> 00:50:06,569
+Você me enganou.
+Eu não teria...
+
+590
+00:50:06,603 --> 00:50:08,338
+Eu nunca, nunca...
+
+591
+00:50:08,371 --> 00:50:12,676
+Sim, eu sei.
+Mas não é de todo ruim, é?
+
+592
+00:50:14,110 --> 00:50:17,113
+Acho que você achou
+bastante agradável.
+
+593
+00:50:18,481 --> 00:50:20,784
+Ah, pare...
+Ou melhor, socorro.
+
+594
+00:50:20,817 --> 00:50:22,886
+Ah, Brad. Brad!
+
+595
+00:50:23,887 --> 00:50:26,022
+O Brad já deve
+estar dormindo.
+
+596
+00:50:26,056 --> 00:50:28,091
+Quer que ele a veja assim?
+
+597
+00:50:28,124 --> 00:50:29,726
+Assim? Assim como?
+
+598
+00:50:29,759 --> 00:50:31,394
+A culpa é sua.
+Você é o culpado.
+
+599
+00:50:31,428 --> 00:50:34,331
+Eu estava me guardando.
+
+600
+00:50:35,065 --> 00:50:38,969
+Tenho certeza
+de que não está de todo gasta.
+
+601
+00:50:39,002 --> 00:50:41,671
+Promete não contar ao Brad?
+
+602
+00:50:41,705 --> 00:50:44,641
+Juro por Deus.
+
+603
+00:52:36,419 --> 00:52:38,388
+Brad,
+este lugar é horrível.
+
+604
+00:52:38,421 --> 00:52:40,523
+Vai nos destruir.
+
+605
+00:52:40,557 --> 00:52:44,160
+Não se preocupe, Janet,
+iremos embora de manhã.
+
+606
+00:52:44,194 --> 00:52:46,930
+Brad, você é tão forte
+e protetor.
+
+607
+00:52:51,701 --> 00:52:52,869
+Você!
+
+608
+00:52:52,902 --> 00:52:56,306
+Temo que sim, Brad.
+Mas não é gostoso?
+
+609
+00:52:56,339 --> 00:52:59,242
+O que você fez com a Janet?
+
+610
+00:52:59,275 --> 00:53:02,312
+Nada.
+Acha que deveria fazer?
+
+611
+00:53:02,345 --> 00:53:04,414
+Você me enganou.
+Eu não teria...
+
+612
+00:53:04,447 --> 00:53:06,583
+Eu nunca, nunca...
+
+613
+00:53:06,616 --> 00:53:09,986
+Sim, eu sei.
+Mas não é de todo ruim, é?
+
+614
+00:53:10,020 --> 00:53:11,988
+Não é nem meio ruim.
+
+615
+00:53:12,022 --> 00:53:14,457
+Acho que você
+gostou bastante.
+
+616
+00:53:15,458 --> 00:53:17,827
+Que macio...
+Você é muito sensual.
+
+617
+00:53:17,861 --> 00:53:19,529
+Pare!
+Ah, Janet.
+
+618
+00:53:20,730 --> 00:53:21,798
+Janet!
+
+619
+00:53:22,799 --> 00:53:24,701
+A Janet
+já deve estar dormindo.
+
+620
+00:53:24,734 --> 00:53:26,636
+Quer que ela o veja assim?
+
+621
+00:53:26,670 --> 00:53:28,772
+Assim? Assim como?
+
+622
+00:53:28,805 --> 00:53:31,007
+A culpa é sua.
+Você é o culpado.
+
+623
+00:53:31,041 --> 00:53:33,576
+Eu achei
+que realmente fosse ela.
+
+624
+00:53:33,610 --> 00:53:37,380
+Vamos, Brad, admita.
+Você gostou, não gostou?
+
+625
+00:53:37,414 --> 00:53:40,850
+Não é nenhum pecado
+se entregar ao prazer.
+
+626
+00:53:40,884 --> 00:53:45,221
+Brad, você já desperdiçou
+muito tempo.
+
+627
+00:53:45,255 --> 00:53:48,391
+A Janet não precisa saber.
+Eu não vou contar.
+
+628
+00:53:48,425 --> 00:53:51,394
+Você promete não contar?
+
+629
+00:53:51,428 --> 00:53:54,998
+Pela alma da minha mãe.
+
+630
+00:53:56,566 --> 00:54:00,403
+Amo, o Rocky arrebentou
+as correntes e desapareceu.
+
+631
+00:54:00,437 --> 00:54:04,341
+O novo brinquedo está solto
+em algum lugar do castelo.
+
+632
+00:54:04,374 --> 00:54:08,144
+A Magenta
+acaba de soltar os cachorros.
+
+633
+00:54:10,380 --> 00:54:12,349
+Estou indo.
+
+634
+00:54:16,586 --> 00:54:18,688
+O que está acontecendo?
+
+635
+00:54:18,722 --> 00:54:20,357
+Onde está o Brad?
+
+636
+00:54:20,390 --> 00:54:23,093
+Onde está qualquer um?
+
+637
+00:54:31,668 --> 00:54:33,703
+Ah, Brad.
+
+638
+00:54:33,737 --> 00:54:35,872
+Brad, meu querido.
+
+639
+00:54:35,905 --> 00:54:39,242
+Como pude fazer isto
+com você?
+
+640
+00:54:50,553 --> 00:54:53,657
+Se não tivéssemos
+feito esta viagem...
+
+641
+00:54:53,690 --> 00:54:57,227
+Se o carro
+não tivesse quebrado...
+
+642
+00:54:57,260 --> 00:55:03,500
+Se pelo menos estivéssemos
+entre amigos ou pessoas sãs...
+
+643
+00:55:04,567 --> 00:55:06,636
+Ah, Brad!
+
+644
+00:55:09,339 --> 00:55:11,274
+O que fizeram com ele?
+
+645
+00:55:14,110 --> 00:55:15,278
+Ah, Brad!
+
+646
+00:55:16,279 --> 00:55:18,114
+Ah, Brad!
+
+647
+00:55:18,148 --> 00:55:20,283
+Como pôde?
+
+648
+00:55:44,407 --> 00:55:46,977
+Você está ferido.
+
+649
+00:55:48,545 --> 00:55:51,047
+Foram eles
+que fizeram isso com você?
+
+650
+00:55:53,850 --> 00:55:56,820
+Pronto.
+Vou cuidar de suas feridas.
+
+651
+00:55:57,821 --> 00:55:59,990
+Pobrezinho...
+Pronto.
+
+652
+00:56:11,267 --> 00:56:15,672
+"Emoção: agitação
+ou distúrbio da mente;
+
+653
+00:56:15,705 --> 00:56:19,509
+veemência
+ou estado mental agitado."
+
+654
+00:56:21,444 --> 00:56:25,682
+É também
+um senhor poderoso e irracional.
+
+655
+00:56:25,715 --> 00:56:28,251
+E, pelo que Magenta
+e Columbia
+
+656
+00:56:28,284 --> 00:56:30,954
+ansiosamente viam
+pelo monitor,
+
+657
+00:56:30,987 --> 00:56:32,555
+havia pouca dúvida
+
+658
+00:56:32,589 --> 00:56:36,860
+de que Janet
+havia se tornado sua escrava.
+
+659
+00:56:36,893 --> 00:56:40,030
+Conte para a gente, Janet.
+
+660
+00:56:42,732 --> 00:56:46,069
+<i>Eu estava</i>
+<i>me sentindo vencida</i>
+
+661
+00:56:46,102 --> 00:56:49,205
+<i>não conseguia vencer</i>
+
+662
+00:56:49,239 --> 00:56:55,011
+<i>antes eu apenas</i>
+<i>havia beijado</i>
+
+663
+00:56:55,045 --> 00:56:57,647
+Quer dizer que ela...
+
+664
+00:56:57,681 --> 00:57:01,151
+<i>achava</i>
+<i>que não fazia sentido</i>
+
+665
+00:57:01,184 --> 00:57:04,721
+<i>dar amassos pesados</i>
+
+666
+00:57:04,754 --> 00:57:08,024
+<i>isso apenas leva a problemas</i>
+
+667
+00:57:08,058 --> 00:57:11,828
+<i>e calcinhas molhadas</i>
+
+668
+00:57:11,861 --> 00:57:15,231
+<i>agora</i>
+<i>tudo o que quero saber</i>
+
+669
+00:57:15,265 --> 00:57:18,168
+<i>é como continuar</i>
+
+670
+00:57:18,201 --> 00:57:21,471
+<i>eu provei do sangue</i>
+<i>e quero mais</i>
+
+671
+00:57:21,504 --> 00:57:24,040
+<i>mais, mais, mais...</i>
+
+672
+00:57:24,074 --> 00:57:26,977
+<i>não criarei</i>
+<i>qualquer resistência</i>
+
+673
+00:57:27,010 --> 00:57:29,913
+<i>quero ir até o fim</i>
+
+674
+00:57:29,946 --> 00:57:33,049
+<i>eu tenho uma coceira</i>
+<i>para coçar</i>
+
+675
+00:57:33,083 --> 00:57:35,685
+<i>e preciso de ajuda</i>
+
+676
+00:57:35,719 --> 00:57:38,488
+<i>toque-me,</i>
+<i>toque-me, toque-me</i>
+
+677
+00:57:38,521 --> 00:57:41,324
+<i>quero me sentir suja</i>
+
+678
+00:57:41,358 --> 00:57:43,994
+<i>me excite, me arrepie</i>
+<i>e me satisfaça</i>
+
+679
+00:57:44,027 --> 00:57:47,163
+<i>criatura da noite</i>
+
+680
+00:57:51,735 --> 00:57:54,337
+<i>e se alguma coisa crescer</i>
+
+681
+00:57:54,371 --> 00:57:57,374
+<i>enquanto você posa</i>
+
+682
+00:57:57,407 --> 00:58:00,810
+<i>eu te encho de óleo</i>
+<i>e te massageio</i>
+
+683
+00:58:00,844 --> 00:58:03,279
+<i>massageia, massageia</i>
+<i>massageia...</i>
+
+684
+00:58:03,313 --> 00:58:06,516
+<i>e isso é apenas</i>
+<i>uma pequena fração</i>
+
+685
+00:58:06,549 --> 00:58:09,386
+<i>da atração principal</i>
+
+686
+00:58:09,419 --> 00:58:12,088
+<i>você precisa</i>
+<i>de uma mão amiga</i>
+
+687
+00:58:12,122 --> 00:58:14,591
+<i>e eu preciso de ação</i>
+
+688
+00:58:14,624 --> 00:58:17,394
+<i>toque-me,</i>
+<i>toque-me, toque-me</i>
+
+689
+00:58:17,427 --> 00:58:20,230
+<i>quero me sentir suja</i>
+
+690
+00:58:20,263 --> 00:58:22,899
+<i>me excite, me arrepie</i>
+<i>e me satisfaça</i>
+
+691
+00:58:22,932 --> 00:58:25,735
+<i>criatura da noite</i>
+
+692
+00:58:25,769 --> 00:58:28,405
+<i>toque-me,</i>
+<i>toque-me, toque-me</i>
+
+693
+00:58:28,438 --> 00:58:31,107
+<i>quero me sentir suja</i>
+
+694
+00:58:31,141 --> 00:58:33,843
+<i>me excite, me arrepie</i>
+<i>e me satisfaça</i>
+
+695
+00:58:33,877 --> 00:58:36,313
+<i>criatura da noite</i>
+
+696
+00:58:36,346 --> 00:58:39,482
+<i>toque-me,</i>
+<i>toque-me, toque-me</i>
+
+697
+00:58:39,516 --> 00:58:42,118
+<i>quero me sentir suja</i>
+
+698
+00:58:42,152 --> 00:58:44,688
+<i>me excite, me arrepie</i>
+<i>e me satisfaça</i>
+
+699
+00:58:44,721 --> 00:58:47,324
+<i>criatura da noite</i>
+
+700
+00:58:47,824 --> 00:58:49,592
+<i>criatura da noite</i>
+
+701
+00:58:50,393 --> 00:58:52,462
+<i>criatura da noite</i>
+
+702
+00:58:53,129 --> 00:58:55,398
+<i>criatura da noite</i>
+
+703
+00:58:56,132 --> 00:58:57,600
+<i>criatura da noite</i>
+
+704
+00:58:58,101 --> 00:58:59,903
+<i>criatura da noite</i>
+
+705
+00:59:00,403 --> 00:59:02,806
+<i>criatura da noite</i>
+
+706
+00:59:03,306 --> 00:59:05,141
+<i>criatura da noite</i>
+
+707
+00:59:05,642 --> 00:59:08,411
+<i>criatura da noite</i>
+
+708
+00:59:15,318 --> 00:59:16,987
+Clemência!
+
+709
+00:59:20,190 --> 00:59:21,825
+Como isso aconteceu?
+
+710
+00:59:21,858 --> 00:59:25,328
+Você deveria estar
+cuidando dele.
+
+711
+00:59:25,362 --> 00:59:29,399
+Eu me afastei
+por um minuto, amo.
+
+712
+00:59:29,432 --> 00:59:34,270
+Vamos ver se o encontramos
+no monitor.
+
+713
+00:59:41,378 --> 00:59:42,679
+Amo.
+
+714
+00:59:42,712 --> 00:59:45,949
+Amo, temos uma visita.
+
+715
+00:59:51,388 --> 00:59:53,289
+Scotty!
+
+716
+00:59:54,958 --> 00:59:56,559
+Dr. Everett Scott.
+
+717
+00:59:56,593 --> 00:59:59,996
+Você conhece esse terráqueo...
+Essa pessoa?
+
+718
+01:00:00,030 --> 01:00:03,767
+Com certeza.
+É um velho amigo meu.
+
+719
+01:00:03,800 --> 01:00:05,602
+Entendo.
+
+720
+01:00:06,870 --> 01:00:10,073
+Então, isto não foi
+mera coincidência.
+
+721
+01:00:10,106 --> 01:00:13,276
+Você veio aqui
+com um propósito.
+
+722
+01:00:13,310 --> 01:00:15,512
+Eu já disse,
+o meu carro quebrou.
+
+723
+01:00:15,545 --> 01:00:17,347
+É a verdade.
+
+724
+01:00:17,380 --> 01:00:19,916
+Eu sei o que você disse,
+Brad.
+
+725
+01:00:19,949 --> 01:00:24,921
+Mas esse Everett Scott...
+Seu nome me é familiar.
+
+726
+01:00:24,954 --> 01:00:27,857
+Ele era professor de Ciências
+na Escola Secundária Denton.
+
+727
+01:00:27,891 --> 01:00:30,727
+Agora trabalha
+para o seu governo, não é, Brad?
+
+728
+01:00:30,760 --> 01:00:36,700
+Ele é do Depto. de Investigação
+do que vocês chamam de "óvnis".
+
+729
+01:00:36,733 --> 01:00:37,734
+Não é verdade, Brad?
+
+730
+01:00:37,767 --> 01:00:39,169
+-Pode ser.
+-Seu...
+
+731
+01:00:39,202 --> 01:00:40,236
+Eu não sei.
+
+732
+01:00:40,270 --> 01:00:43,139
+O invasor
+está entrando no prédio, amo.
+
+733
+01:00:46,476 --> 01:00:50,347
+Ele deve estar na sala Zen.
+
+734
+01:00:57,587 --> 01:01:00,924
+Devemos solicitar
+que compareça pessoalmente?
+
+735
+01:01:05,528 --> 01:01:07,163
+ÍMÃ ELETROMAGNÉTICO
+TRIPLO
+
+736
+01:01:35,892 --> 01:01:37,694
+Amigo Scott!
+
+737
+01:01:49,005 --> 01:01:53,209
+Frank N. Furter,
+finalmente nos conhecemos.
+
+738
+01:01:54,644 --> 01:01:56,379
+Dr. Scott!
+
+739
+01:01:56,413 --> 01:01:58,782
+Brad,
+o que está fazendo aqui?
+
+740
+01:02:00,183 --> 01:02:02,218
+Não faça joguinhos,
+dr. Scott.
+
+741
+01:02:03,219 --> 01:02:06,423
+Você sabe exatamente
+o que Brad Majors faz aqui.
+
+742
+01:02:06,456 --> 01:02:08,992
+Era parte do seu plano,
+não era?
+
+743
+01:02:09,025 --> 01:02:12,629
+Que ele e a fêmea verificassem
+o esquema para você?
+
+744
+01:02:12,662 --> 01:02:17,934
+Infelizmente,
+todos os planos irão mudar.
+
+745
+01:02:19,436 --> 01:02:21,905
+Espero que seja flexível,
+dr. Scott.
+
+746
+01:02:21,938 --> 01:02:24,941
+Eu sei que o Brad é.
+
+747
+01:02:25,475 --> 01:02:29,179
+Posso garantir que a presença
+do Brad aqui é uma surpresa.
+
+748
+01:02:29,212 --> 01:02:32,015
+-Vim aqui atrás do Eddie.
+-Eddie? Eu o vi...
+
+749
+01:02:32,048 --> 01:02:37,220
+Eddie? O que você sabe
+sobre o Eddie, dr. Scott?
+
+750
+01:02:37,253 --> 01:02:40,657
+Eu sei muitas coisas
+sobre o Eddie.
+
+751
+01:02:40,690 --> 01:02:44,127
+Acontece que o Eddie
+é meu sobrinho.
+
+752
+01:02:49,199 --> 01:02:50,634
+Dr. Scott!
+
+753
+01:02:54,904 --> 01:02:56,539
+-Janet!
+-Dr. Scott!
+
+754
+01:02:56,573 --> 01:02:58,041
+-Janet!
+-Brad!
+
+755
+01:02:58,074 --> 01:03:00,243
+-Rocky!
+-Janet!
+
+756
+01:03:00,276 --> 01:03:01,978
+-Dr. Scott!
+-Janet!
+
+757
+01:03:02,012 --> 01:03:03,680
+-Brad!
+-Rocky!
+
+758
+01:03:03,713 --> 01:03:05,882
+-Janet!
+-Dr. Scott!
+
+759
+01:03:05,915 --> 01:03:07,117
+-Janet!
+-Brad!
+
+760
+01:03:07,150 --> 01:03:08,318
+Rocky!
+
+761
+01:03:08,351 --> 01:03:16,092
+Escute, eu o criei,
+e posso destruí-lo também.
+
+762
+01:03:19,229 --> 01:03:22,165
+Amo, o jantar está pronto.
+
+763
+01:03:25,101 --> 01:03:26,670
+Ótimo.
+
+764
+01:03:27,737 --> 01:03:32,242
+Devido às circunstâncias,
+traje formal é opcional.
+
+765
+01:03:35,312 --> 01:03:39,783
+Comida sempre teve um papel
+vital nos rituais da vida.
+
+766
+01:03:39,816 --> 01:03:41,351
+A distribuição de pães,
+
+767
+01:03:41,384 --> 01:03:43,953
+a última refeição
+de um condenado
+
+768
+01:03:43,987 --> 01:03:48,224
+e, agora, esta refeição.
+
+769
+01:03:48,258 --> 01:03:51,928
+Porém, por mais informal
+que possa parecer,
+
+770
+01:03:51,961 --> 01:03:56,266
+pode ter certeza de que
+não era um jantar entre amigos.
+
+771
+01:05:13,009 --> 01:05:14,077
+Um brinde.
+
+772
+01:05:15,578 --> 01:05:17,580
+Aos amigos ausentes.
+
+773
+01:05:18,581 --> 01:05:20,283
+Aos amigos ausentes.
+
+774
+01:05:24,087 --> 01:05:26,856
+E Rocky...
+
+775
+01:05:35,865 --> 01:05:40,003
+<i>Parabéns pra você</i>
+<i>nesta data querida</i>
+
+776
+01:05:40,036 --> 01:05:43,073
+<i>muitas felicidades</i>
+<i>muitos anos de vida</i>
+
+777
+01:05:43,106 --> 01:05:44,240
+Podemos?
+
+778
+01:06:02,892 --> 01:06:05,662
+Estou aqui
+para falar do Eddie.
+
+779
+01:06:05,695 --> 01:06:06,896
+Eddie!
+
+780
+01:06:11,534 --> 01:06:15,872
+É um assunto bastante tenro.
+Alguém quer outra fatia?
+
+781
+01:06:22,345 --> 01:06:23,713
+Com licença.
+
+782
+01:06:35,692 --> 01:06:37,694
+Eu sabia que ele andava
+com o bando errado.
+
+783
+01:06:37,727 --> 01:06:39,696
+Mas é pior
+do que eu imaginava.
+
+784
+01:06:39,729 --> 01:06:41,064
+Alienígenas!
+
+785
+01:06:41,097 --> 01:06:43,066
+Dr. Scott!
+
+786
+01:06:43,099 --> 01:06:45,235
+Prossiga, dr. Scott.
+
+787
+01:06:46,369 --> 01:06:49,939
+Ou devo chamá-lo
+de dr. Von Scott?
+
+788
+01:06:49,973 --> 01:06:53,943
+-O que você está sugerindo?
+-Tudo bem!
+
+789
+01:06:53,977 --> 01:06:56,246
+-Mas dr. Scott...
+-Está tudo bem, Brad.
+
+790
+01:06:59,416 --> 01:07:02,519
+<i>Desde o dia em que nasceu</i>
+
+791
+01:07:05,188 --> 01:07:07,791
+<i>ele era encrenca</i>
+
+792
+01:07:09,993 --> 01:07:12,929
+<i>ele era a pedra</i>
+
+793
+01:07:14,297 --> 01:07:17,467
+<i>no sapato da mãe</i>
+
+794
+01:07:20,136 --> 01:07:22,772
+<i>ela tentou, em vão</i>
+
+795
+01:07:25,709 --> 01:07:30,146
+<i>mas ele nunca lhe causou</i>
+<i>nada além de vergonha</i>
+
+796
+01:07:31,448 --> 01:07:38,121
+<i>ele saiu de casa</i>
+<i>no dia em que ela morreu</i>
+
+797
+01:07:38,154 --> 01:07:43,193
+<i>desde o dia que ela partiu</i>
+<i>tudo que ele queria</i>
+
+798
+01:07:44,661 --> 01:07:49,032
+<i>era rock'n'roll, pornografia</i>
+<i>e uma motocicleta</i>
+
+799
+01:07:50,834 --> 01:07:52,302
+<i>usando várias drogas</i>
+
+800
+01:07:52,836 --> 01:07:54,137
+DELINQUENTE JUVENIL
+
+801
+01:07:54,170 --> 01:07:56,773
+<i>ele era um moleque sacana</i>
+
+802
+01:07:57,607 --> 01:08:02,278
+<i>Que enganava todo mundo</i>
+
+803
+01:08:03,613 --> 01:08:06,316
+<i>quando o Eddie disse</i>
+<i>que não gostava de seu ursinho</i>
+
+804
+01:08:06,349 --> 01:08:09,185
+<i>já se sabia</i>
+<i>que ele não valia nada</i>
+
+805
+01:08:09,219 --> 01:08:12,155
+<i>mas quando ele ameaçava</i>
+<i>sua vida com uma faca</i>
+
+806
+01:08:12,188 --> 01:08:14,024
+<i>-que sujeito...</i>
+<i>-dá vontade de chorar</i>
+
+807
+01:08:14,057 --> 01:08:15,825
+<i>e eu chorei</i>
+
+808
+01:08:15,859 --> 01:08:19,095
+<i>tudo mundo o esculhambava</i>
+
+809
+01:08:19,129 --> 01:08:22,265
+<i>eu praticamente o amava</i>
+
+810
+01:08:22,298 --> 01:08:28,338
+<i>eu disse: "me escute</i>
+<i>mantenha-se são na insanidade"</i>
+
+811
+01:08:28,371 --> 01:08:33,710
+<i>mas ele trancou a porta</i>
+<i>e jogou a chave fora</i>
+
+812
+01:08:33,743 --> 01:08:38,882
+<i>mas ele deve ter se metido</i>
+<i>em alguma coisa</i>
+
+813
+01:08:40,450 --> 01:08:44,554
+<i>fazendo com que me avisasse</i>
+<i>em um bilhete que diz:</i>
+
+814
+01:08:44,587 --> 01:08:46,289
+<i>o que diz?</i>
+<i>o que diz?</i>
+
+815
+01:08:46,323 --> 01:08:48,525
+<i>"eu perdi a cabeça</i>
+
+816
+01:08:49,759 --> 01:08:52,762
+<i>rápido</i>
+<i>ou poderei estar morto</i>
+
+817
+01:08:52,796 --> 01:08:57,701
+<i>eles não podem continuar</i>
+<i>com tal crueldade"</i>
+
+818
+01:08:59,369 --> 01:09:01,871
+<i>quando o Eddie disse</i>
+<i>que não gostava de seu ursinho</i>
+
+819
+01:09:01,905 --> 01:09:04,674
+<i>já se sabia</i>
+<i>que ele não valia nada</i>
+
+820
+01:09:04,708 --> 01:09:07,877
+<i>mas quando ele ameaçava</i>
+<i>sua vida com uma faca</i>
+
+821
+01:09:07,911 --> 01:09:09,579
+<i>-que sujeito...</i>
+<i>-dá vontade de chorar</i>
+
+822
+01:09:09,612 --> 01:09:11,114
+<i>e eu chorei</i>
+
+823
+01:09:11,147 --> 01:09:13,883
+<i>quando o Eddie disse</i>
+<i>que não gostava de seu ursinho</i>
+
+824
+01:09:13,917 --> 01:09:16,619
+<i>já se sabia</i>
+<i>que ele não valia nada</i>
+
+825
+01:09:16,653 --> 01:09:20,256
+<i>mas quando ele ameaçava</i>
+<i>sua vida com uma faca</i>
+
+826
+01:09:20,290 --> 01:09:23,560
+<i>que sujeito...</i>
+
+827
+01:09:26,062 --> 01:09:27,998
+<i>dá vontade de chorar</i>
+
+828
+01:09:30,800 --> 01:09:34,304
+<i>e eu chorei</i>
+
+829
+01:09:53,356 --> 01:09:54,391
+Rocky!
+
+830
+01:09:55,759 --> 01:09:58,628
+Como pôde?
+
+831
+01:10:06,303 --> 01:10:07,871
+Por aqui! Por aqui!
+
+832
+01:10:10,907 --> 01:10:12,742
+Calada!
+
+833
+01:10:13,877 --> 01:10:16,680
+<i>Eu já disse uma vez</i>
+<i>não vou repetir</i>
+
+834
+01:10:16,713 --> 01:10:20,517
+<i>é melhor ficar esperta</i>
+<i>Janet Weiss</i>
+
+835
+01:10:20,550 --> 01:10:24,454
+<i>a sua torta de maçã</i>
+<i>não é tão gostosa</i>
+
+836
+01:10:24,487 --> 01:10:28,058
+<i>é melhor ficar esperta</i>
+<i>Janet Weiss</i>
+
+837
+01:10:35,065 --> 01:10:38,401
+<i>eu plantei a semente</i>
+<i>só deve precisar disso</i>
+
+838
+01:10:38,435 --> 01:10:40,570
+<i>você é tão sensual</i>
+<i>quanto um lápis</i>
+
+839
+01:10:40,603 --> 01:10:42,639
+<i>enrolada</i>
+<i>como uma corda de violão</i>
+
+840
+01:10:42,672 --> 01:10:45,408
+<i>quando a gente transou</i>
+<i>você ouviu sinos?</i>
+
+841
+01:10:45,442 --> 01:10:49,145
+<i>Você é travada?</i>
+<i>Ouça o meu conselho</i>
+
+842
+01:10:49,179 --> 01:10:52,782
+<i>é melhor ficar esperta</i>
+<i>Janet Weiss</i>
+
+843
+01:10:53,750 --> 01:10:57,921
+<i>O transdutor vai seduzi-la</i>
+
+844
+01:10:59,055 --> 01:11:02,425
+Meus pés!
+Não consigo mover meus pés!
+
+845
+01:11:02,459 --> 01:11:05,895
+Minhas rodas!
+Não consigo mover minhas rodas!
+
+846
+01:11:07,030 --> 01:11:09,165
+É como se estivéssemos
+grudados no lugar.
+
+847
+01:11:09,199 --> 01:11:15,705
+Vocês estão tremendo de medo,
+seus pequenos idiotas.
+
+848
+01:11:16,539 --> 01:11:18,141
+Estamos presos!
+
+849
+01:11:18,708 --> 01:11:20,610
+<i>você se acostuma</i>
+
+850
+01:11:20,644 --> 01:11:23,313
+<i>uma foda mental</i>
+<i>pode ser legal</i>
+
+851
+01:11:23,346 --> 01:11:25,081
+Você verá
+que os terráqueos
+
+852
+01:11:25,115 --> 01:11:27,450
+não são tão indefesos
+quanto imagina.
+
+853
+01:11:27,484 --> 01:11:30,253
+Este transdutor sônico
+é, eu imagino,
+
+854
+01:11:30,286 --> 01:11:32,389
+alguma espécie
+de mecanismo de transporte
+
+855
+01:11:32,422 --> 01:11:34,324
+audiovibratório
+fisiomolecular.
+
+856
+01:11:34,357 --> 01:11:36,026
+-Que dizer...
+-Sim, Brad.
+
+857
+01:11:36,059 --> 01:11:39,629
+É algo em que nós estamos
+trabalhando há algum tempo.
+
+858
+01:11:39,663 --> 01:11:43,400
+Mas parece que nosso amigo
+conseguiu aperfeiçoá-lo.
+
+859
+01:11:43,433 --> 01:11:46,970
+Um dispositivo
+capaz de quebrar a matéria
+
+860
+01:11:47,003 --> 01:11:49,973
+e projetá-la
+através do espaço,
+
+861
+01:11:50,006 --> 01:11:54,344
+e, quem sabe,
+até através do tempo.
+
+862
+01:11:54,377 --> 01:11:57,347
+Quer dizer que ele vai
+nos mandar para outro planeta?
+
+863
+01:11:57,380 --> 01:12:00,250
+<i>planeta, "schuleta", Janet</i>
+
+864
+01:12:00,750 --> 01:12:04,287
+<i>é melhor ficar esperta</i>
+<i>Janet Weiss</i>
+
+865
+01:12:04,321 --> 01:12:08,425
+<i>é melhor ficar esperta</i>
+<i>e malhar as pernas</i>
+
+866
+01:12:08,458 --> 01:12:10,360
+<i>é melhor ficar esperta</i>
+
+867
+01:12:10,393 --> 01:12:12,429
+E então ela gritou...
+
+868
+01:12:12,462 --> 01:12:16,266
+Pare!
+
+869
+01:12:18,635 --> 01:12:24,374
+<i>não fique nervosa e agitada</i>
+
+870
+01:12:24,407 --> 01:12:28,878
+<i>use um pouco de mostarda</i>
+
+871
+01:12:28,912 --> 01:12:31,681
+<i>você é um cachorro-quente</i>
+
+872
+01:12:31,715 --> 01:12:37,954
+<i>e é melhor</i>
+<i>não tentar machucá-la</i>
+
+873
+01:12:37,988 --> 01:12:40,390
+<i>Frank Furter</i>
+
+874
+01:12:40,423 --> 01:12:43,393
+<i>você é um cachorro-quente</i>
+
+875
+01:12:43,426 --> 01:12:49,332
+<i>e é melhor</i>
+<i>não tentar machucá-la</i>
+
+876
+01:12:49,366 --> 01:12:52,135
+<i>Frank Furter</i>
+
+877
+01:12:52,168 --> 01:12:54,871
+<i>você é um cachorro-quente</i>
+
+878
+01:12:57,374 --> 01:13:01,077
+Meu Deus, eu não aguento
+mais nada disso!
+
+879
+01:13:01,111 --> 01:13:03,413
+Primeiro,
+você me despreza pelo Eddie,
+
+880
+01:13:03,446 --> 01:13:06,650
+depois o joga fora
+como um casaco velho pelo Rocky.
+
+881
+01:13:06,683 --> 01:13:10,053
+Você mastiga as pessoas
+e depois as cospe fora.
+
+882
+01:13:11,121 --> 01:13:13,723
+Eu amava você.
+Está me ouvindo?
+
+883
+01:13:13,757 --> 01:13:16,159
+Eu amava você.
+E aonde isso me levou?
+
+884
+01:13:16,192 --> 01:13:18,528
+Vou lhe dizer:
+a lugar algum!
+
+885
+01:13:18,561 --> 01:13:19,929
+Você é como uma esponja.
+
+886
+01:13:19,963 --> 01:13:23,300
+Suga os outros
+de amor e sentimentos.
+
+887
+01:13:23,333 --> 01:13:25,101
+Para mim, chega!
+
+888
+01:13:25,135 --> 01:13:27,437
+Tem de escolher
+entre o Rocky e eu.
+
+889
+01:13:27,470 --> 01:13:30,073
+Ele tem esse nome
+pelas pedras no cérebro.
+
+890
+01:13:40,050 --> 01:13:42,585
+Não é fácil se divertir.
+
+891
+01:13:51,161 --> 01:13:54,297
+Até sorrir
+faz o meu rosto doer.
+
+892
+01:13:57,867 --> 01:14:00,503
+Meus filhos
+se viraram contra mim.
+
+893
+01:14:00,537 --> 01:14:04,107
+O Rocky está se comportando
+igual ao Eddie.
+
+894
+01:14:07,043 --> 01:14:11,014
+Acha que errei dividindo
+o cérebro entre os dois?
+
+895
+01:14:11,047 --> 01:14:14,017
+Estou cansada deste mundo.
+
+896
+01:14:14,050 --> 01:14:17,020
+Quando vamos voltar
+para a Transilvânia?
+
+897
+01:14:18,621 --> 01:14:24,427
+Magenta, sou muito grato
+a você e a seu irmão, Riff Raff.
+
+898
+01:14:24,461 --> 01:14:27,163
+Vocês me serviram bem.
+
+899
+01:14:27,197 --> 01:14:31,167
+Lealdade igual à sua
+não passará sem recompensa.
+
+900
+01:14:31,201 --> 01:14:34,804
+Você vai descobrir
+que, quando estou no astral,
+
+901
+01:14:34,838 --> 01:14:36,873
+posso ser
+bastante generoso.
+
+902
+01:14:36,906 --> 01:14:39,876
+Eu não peço nada, amo.
+
+903
+01:14:39,909 --> 01:14:43,913
+E é isso que receberá.
+Em abundância.
+
+904
+01:14:46,583 --> 01:14:49,486
+Venham, estamos prontos
+para o espetáculo.
+
+905
+01:15:18,815 --> 01:15:23,086
+E então, por alguma
+coincidência extraordinária,
+
+906
+01:15:23,119 --> 01:15:24,888
+o destino
+parecia ter decidido
+
+907
+01:15:24,921 --> 01:15:27,757
+que Brad e Janet
+manteriam o encontro
+
+908
+01:15:27,791 --> 01:15:30,460
+com o amigo
+dr. Everett Scott.
+
+909
+01:15:30,493 --> 01:15:35,665
+Mas seria numa situação
+que ninguém poderia prever.
+
+910
+01:15:35,699 --> 01:15:40,437
+E, poucas horas depois
+de anunciarem seu noivado,
+
+911
+01:15:40,470 --> 01:15:47,043
+Brad e Janet haviam provado
+do fruto proibido.
+
+912
+01:15:48,845 --> 01:15:50,714
+Só isso já prova
+
+913
+01:15:50,747 --> 01:15:54,351
+que o anfitrião
+era um homem de pouca moral
+
+914
+01:15:54,384 --> 01:15:56,786
+e alguma persuasão.
+
+915
+01:15:57,854 --> 01:16:02,792
+A que outras indignidades
+seriam eles submetidos?
+
+916
+01:16:02,826 --> 01:16:07,998
+E que espetáculo era esse
+que havia sido mencionado?
+
+917
+01:16:08,031 --> 01:16:11,067
+Em uma casa vazia,
+
+918
+01:16:11,101 --> 01:16:14,270
+no meio da noite,
+
+919
+01:16:14,304 --> 01:16:21,511
+que plano diabólico havia criado
+a imaginação insana de Frank?
+
+920
+01:16:23,813 --> 01:16:26,416
+O que seria?
+
+921
+01:16:26,449 --> 01:16:28,652
+Pelo que havia acontecido,
+
+922
+01:16:28,685 --> 01:16:34,057
+estava claro que isto
+não seria nenhum piquenique.
+
+923
+01:17:02,285 --> 01:17:06,256
+<i>Quando tudo começou</i>
+<i>era ótimo</i>
+
+924
+01:17:06,289 --> 01:17:10,493
+<i>eu era uma fã do Frankie</i>
+
+925
+01:17:10,527 --> 01:17:14,898
+<i>mas tudo terminou</i>
+<i>quando ele teve a ideia</i>
+
+926
+01:17:14,931 --> 01:17:19,202
+<i>de começar a trabalhar</i>
+<i>em um homem musculoso</i>
+
+927
+01:17:19,235 --> 01:17:23,139
+<i>Agora a única coisa</i>
+<i>que me dá esperança</i>
+
+928
+01:17:23,173 --> 01:17:28,144
+<i>é o meu amor</i>
+<i>por um certo bobalhão</i>
+
+929
+01:17:28,178 --> 01:17:30,480
+<i>que colore a minha vida</i>
+<i>e me mantém</i>
+
+930
+01:17:30,513 --> 01:17:34,551
+<i>Afastada de problemas</i>
+<i>e sofrimento</i>
+
+931
+01:17:36,186 --> 01:17:39,856
+<i>eu tenho apenas</i>
+<i>7 horas de vida</i>
+
+932
+01:17:39,889 --> 01:17:43,860
+<i>verdadeiramente lindo</i>
+<i>de se admirar</i>
+
+933
+01:17:43,893 --> 01:17:48,365
+<i>e alguém deveria</i>
+<i>ter sido avisado</i>
+
+934
+01:17:48,398 --> 01:17:52,936
+<i>de que minha libido</i>
+<i>ainda não foi controlada</i>
+
+935
+01:17:52,969 --> 01:17:57,007
+<i>a única coisa</i>
+<i>em que vim a confiar</i>
+
+936
+01:17:57,040 --> 01:18:00,810
+<i>é uma onda</i>
+<i>de desejo orgástico</i>
+
+937
+01:18:00,844 --> 01:18:03,880
+<i>que colore a minha vida</i>
+<i>e me mantém</i>
+
+938
+01:18:03,913 --> 01:18:07,584
+<i>afastado de problemas</i>
+<i>e sofrimento</i>
+
+939
+01:18:10,153 --> 01:18:14,391
+<i>está fora do meu controle</i>
+
+940
+01:18:14,424 --> 01:18:18,461
+<i>me ajude, mamãe</i>
+
+941
+01:18:18,495 --> 01:18:22,699
+<i>eu serei bonzinho</i>
+<i>você vai ver</i>
+
+942
+01:18:22,732 --> 01:18:26,903
+<i>afaste este sonho de mim</i>
+
+943
+01:18:26,936 --> 01:18:31,408
+<i>o que está acontecendo?</i>
+
+944
+01:18:31,441 --> 01:18:35,345
+<i>eu me sinto sexy</i>
+
+945
+01:18:35,378 --> 01:18:39,416
+<i>o que deu em mim?</i>
+
+946
+01:18:39,449 --> 01:18:42,952
+<i>está acontecendo de novo!</i>
+
+947
+01:18:45,255 --> 01:18:49,359
+<i>eu me sinto libertada</i>
+
+948
+01:18:49,392 --> 01:18:53,096
+<i>os tempos ruins</i>
+<i>ficaram para trás</i>
+
+949
+01:18:53,129 --> 01:18:57,300
+<i>a minha autoconfiança</i>
+<i>aumentou</i>
+
+950
+01:18:57,334 --> 01:19:01,438
+<i>a realidade está aqui</i>
+
+951
+01:19:01,471 --> 01:19:05,375
+<i>o jogo foi terminado</i>
+
+952
+01:19:05,408 --> 01:19:09,179
+<i>minha mente foi expandida</i>
+
+953
+01:19:09,212 --> 01:19:13,483
+<i>é o máximo</i>
+<i>que o Frankie aterrissou</i>
+
+954
+01:19:13,516 --> 01:19:18,788
+<i>Seu desejo é tão sincero</i>
+
+955
+01:19:54,457 --> 01:19:58,695
+<i>O que aconteceu a Fay Wray?</i>
+
+956
+01:19:59,763 --> 01:20:06,202
+<i>aquela figura delicada</i>
+<i>vestida de cetim</i>
+
+957
+01:20:07,537 --> 01:20:11,541
+<i>quando o vestido</i>
+<i>grudava na coxa dela</i>
+
+958
+01:20:11,574 --> 01:20:17,280
+<i>eu começava a chorar</i>
+
+959
+01:20:18,548 --> 01:20:25,488
+<i>porque queria me vestir</i>
+<i>igual a ela</i>
+
+960
+01:20:26,990 --> 01:20:33,763
+<i>entregue-se</i>
+<i>ao prazer absoluto</i>
+
+961
+01:20:33,797 --> 01:20:41,071
+<i>nade nas águas mornas</i>
+<i>dos pecados da carne</i>
+
+962
+01:20:41,104 --> 01:20:47,911
+<i>pesadelos eróticos</i>
+<i>além de qualquer medida</i>
+
+963
+01:20:47,944 --> 01:20:56,586
+<i>e devaneios sensuais</i>
+<i>para lembrar para sempre</i>
+
+964
+01:20:56,619 --> 01:21:01,558
+<i>você não consegue ver isso?</i>
+
+965
+01:21:15,472 --> 01:21:17,974
+<i>não sonhe</i>
+
+966
+01:21:19,709 --> 01:21:22,012
+<i>faça acontecer</i>
+
+967
+01:21:22,045 --> 01:21:26,049
+<i>não sonhe</i>
+
+968
+01:21:27,417 --> 01:21:29,819
+<i>faça acontecer</i>
+
+969
+01:21:29,853 --> 01:21:32,922
+<i>não sonhe</i>
+
+970
+01:21:34,858 --> 01:21:36,960
+<i>faça acontecer</i>
+
+971
+01:21:37,961 --> 01:21:41,064
+<i>não sonhe</i>
+
+972
+01:21:42,432 --> 01:21:44,534
+<i>faça acontecer</i>
+
+973
+01:21:45,535 --> 01:21:48,872
+<i>não sonhe</i>
+
+974
+01:21:50,106 --> 01:21:52,642
+<i>faça acontecer</i>
+
+975
+01:21:52,676 --> 01:21:55,879
+<i>não sonhe</i>
+
+976
+01:21:57,380 --> 01:21:59,983
+<i>faça acontecer</i>
+
+977
+01:22:00,016 --> 01:22:02,952
+<i>não sonhe</i>
+
+978
+01:22:04,821 --> 01:22:07,424
+<i>faça acontecer</i>
+
+979
+01:22:07,457 --> 01:22:10,527
+<i>não sonhe</i>
+
+980
+01:22:12,195 --> 01:22:14,798
+<i>faça acontecer</i>
+
+981
+01:22:14,831 --> 01:22:18,068
+<i>não sonhe</i>
+
+982
+01:22:19,569 --> 01:22:21,571
+<i>faça acontecer</i>
+
+983
+01:22:23,907 --> 01:22:28,578
+Temos de sair
+desta armadilha
+
+984
+01:22:29,579 --> 01:22:36,152
+antes que a decadência
+destrua nosso livre-arbítrio.
+
+985
+01:22:37,220 --> 01:22:43,793
+Tenho de ser forte
+e tentar me segurar.
+
+986
+01:22:43,827 --> 01:22:50,266
+Senão minha mente
+poderá ceder,
+
+987
+01:22:50,300 --> 01:22:54,838
+e minha vida será regida...
+
+988
+01:22:56,840 --> 01:23:04,280
+<i>pela emoção</i>
+
+989
+01:23:05,515 --> 01:23:09,285
+<i>está fora do meu controle</i>
+
+990
+01:23:09,319 --> 01:23:12,856
+<i>me ajude, mamãe</i>
+
+991
+01:23:12,889 --> 01:23:20,764
+<i>que deus abençoe</i>
+<i>Lili St. Cyr</i>
+
+992
+01:23:26,770 --> 01:23:28,938
+<i>sou selvagem</i>
+<i>e não domesticado</i>
+
+993
+01:23:28,972 --> 01:23:31,374
+<i>sou uma abelha</i>
+<i>com uma picada mortal</i>
+
+994
+01:23:31,408 --> 01:23:33,743
+<i>você dá um tapa</i>
+<i>e sua mente faz "ping"</i>
+
+995
+01:23:33,777 --> 01:23:36,313
+<i>seu coração acelera</i>
+<i>e seu sangue canta</i>
+
+996
+01:23:36,346 --> 01:23:38,615
+<i>então, deixe a festa</i>
+<i>e a música continuarem</i>
+
+997
+01:23:38,648 --> 01:23:41,318
+<i>vamos dançar</i>
+<i>até a vida terminar</i>
+
+998
+01:23:41,351 --> 01:23:42,886
+<i>que colore a minha vida</i>
+<i>e me mantém</i>
+
+999
+01:23:42,919 --> 01:23:45,655
+<i>afastado de problemas</i>
+<i>e sofrimento</i>
+
+1000
+01:23:48,558 --> 01:23:50,827
+<i>somos selvagens</i>
+<i>e não domesticados</i>
+
+1001
+01:23:50,860 --> 01:23:53,196
+<i>somos abelhas</i>
+<i>com picadas mortais</i>
+
+1002
+01:23:53,229 --> 01:23:55,565
+<i>você dá um tapa</i>
+<i>e sua mente faz "ping"</i>
+
+1003
+01:23:55,598 --> 01:23:57,968
+<i>seu coração acelera</i>
+<i>e seu sangue canta</i>
+
+1004
+01:23:58,001 --> 01:24:00,503
+<i>então, deixe a festa</i>
+<i>e a música continuarem</i>
+
+1005
+01:24:00,537 --> 01:24:03,039
+<i>vamos dançar</i>
+<i>até a vida terminar</i>
+
+1006
+01:24:03,073 --> 01:24:04,474
+<i>que colore a minha vida</i>
+<i>e me mantém</i>
+
+1007
+01:24:04,507 --> 01:24:07,377
+<i>Afastado de problemas</i>
+<i>e sofrimento</i>
+
+1008
+01:24:18,822 --> 01:24:21,024
+<i>somos selvagens</i>
+<i>e não domesticados</i>
+
+1009
+01:24:21,057 --> 01:24:23,226
+<i>somos abelhas</i>
+<i>com picadas mortais</i>
+
+1010
+01:24:23,259 --> 01:24:25,595
+<i>você dá um tapa</i>
+<i>e sua mente faz "ping"</i>
+
+1011
+01:24:25,628 --> 01:24:28,031
+<i>seu coração acelera</i>
+<i>e seu sangue canta</i>
+
+1012
+01:24:28,064 --> 01:24:30,433
+<i>Então, deixe a festa</i>
+<i>e a música continuarem</i>
+
+1013
+01:24:30,467 --> 01:24:33,169
+<i>vamos dançar</i>
+<i>até a vida terminar</i>
+
+1014
+01:24:33,203 --> 01:24:34,671
+<i>que colore a minha vida</i>
+<i>e me mantém</i>
+
+1015
+01:24:34,704 --> 01:24:36,840
+<i>afastado de problemas</i>
+<i>e sofrimento</i>
+
+1016
+01:24:42,078 --> 01:24:48,118
+<i>Frank N. Furter</i>
+<i>chegou o fim</i>
+
+1017
+01:24:48,151 --> 01:24:51,621
+<i>sua missão foi um fracasso</i>
+
+1018
+01:24:51,655 --> 01:24:55,125
+<i>seu estilo de vida</i>
+<i>é radical demais</i>
+
+1019
+01:24:55,158 --> 01:24:58,495
+<i>eu sou seu novo comandante</i>
+
+1020
+01:24:58,528 --> 01:25:01,698
+<i>você agora</i>
+<i>é meu prisioneiro</i>
+
+1021
+01:25:01,731 --> 01:25:05,268
+<i>nós voltaremos</i>
+<i>à Transilvânia</i>
+
+1022
+01:25:05,302 --> 01:25:11,875
+<i>prepare o raio de transição</i>
+
+1023
+01:25:12,742 --> 01:25:14,177
+Espere!
+
+1024
+01:25:17,447 --> 01:25:19,382
+Eu posso explicar.
+
+1025
+01:25:49,045 --> 01:25:52,882
+<i>No dia em que eu parti</i>
+
+1026
+01:25:52,916 --> 01:25:57,220
+<i>adeus</i>
+
+1027
+01:25:57,253 --> 01:26:00,991
+<i>era tudo</i>
+<i>o que eu tinha a dizer</i>
+
+1028
+01:26:01,024 --> 01:26:04,561
+<i>agora eu</i>
+
+1029
+01:26:04,594 --> 01:26:08,765
+<i>quero voltar e ficar</i>
+
+1030
+01:26:08,798 --> 01:26:12,002
+<i>minha Nossa</i>
+
+1031
+01:26:12,035 --> 01:26:22,646
+<i>sorria, pois significará</i>
+<i>que eu poderei</i>
+
+1032
+01:26:22,679 --> 01:26:29,519
+<i>porque eu já vi</i>
+<i>céus azuis</i>
+
+1033
+01:26:29,552 --> 01:26:35,558
+<i>através das lágrimas</i>
+<i>nos meus olhos</i>
+
+1034
+01:26:37,961 --> 01:26:40,030
+<i>e compreendi</i>
+
+1035
+01:26:42,999 --> 01:26:45,902
+<i>que vou para casa</i>
+
+1036
+01:26:49,906 --> 01:26:53,843
+<i>eu vou para casa</i>
+
+1037
+01:27:01,151 --> 01:27:05,055
+<i>em todos os lugares</i>
+<i>era a mesma coisa</i>
+
+1038
+01:27:05,088 --> 01:27:08,591
+<i>me sentindo</i>
+
+1039
+01:27:09,326 --> 01:27:12,629
+<i>como se estivesse na rua</i>
+<i>na chuva</i>
+
+1040
+01:27:12,662 --> 01:27:16,266
+<i>rodando</i>
+
+1041
+01:27:16,299 --> 01:27:20,003
+<i>livre para tentar</i>
+<i>encontrar um jogo</i>
+
+1042
+01:27:20,036 --> 01:27:23,340
+<i>dando as cartas</i>
+
+1043
+01:27:23,373 --> 01:27:30,680
+<i>cartas para tristeza</i>
+<i>cartas para a dor</i>
+
+1044
+01:27:33,616 --> 01:27:40,290
+<i>porque eu já vi</i>
+<i>céus azuis</i>
+
+1045
+01:27:40,323 --> 01:27:46,396
+<i>através das lágrimas</i>
+<i>nos meus olhos</i>
+
+1046
+01:27:48,631 --> 01:27:50,734
+<i>e compreendi</i>
+
+1047
+01:27:53,803 --> 01:27:56,706
+<i>que vou para casa</i>
+
+1048
+01:28:00,276 --> 01:28:04,848
+<i>eu vou para casa</i>
+
+1049
+01:28:07,984 --> 01:28:12,155
+<i>eu vou para casa</i>
+
+1050
+01:28:16,292 --> 01:28:26,036
+<i>eu vou para casa</i>
+
+1051
+01:28:45,889 --> 01:28:48,692
+Que sentimental...
+
+1052
+01:29:00,403 --> 01:29:03,006
+E muito presunçoso
+da sua parte.
+
+1053
+01:29:04,507 --> 01:29:09,946
+Quando eu disse que "nós"
+voltaremos para a Transilvânia,
+
+1054
+01:29:09,980 --> 01:29:13,817
+eu me referia apenas
+a Magenta e a mim.
+
+1055
+01:29:13,850 --> 01:29:17,554
+Sinto que tenha achado
+minhas palavras confusas.
+
+1056
+01:29:17,587 --> 01:29:24,728
+Mas você deverá ficar aqui -
+em espírito, pelo menos.
+
+1057
+01:29:26,196 --> 01:29:28,198
+Oh, céus,
+aquilo é um laser!
+
+1058
+01:29:28,231 --> 01:29:30,467
+Sim, dr. Scott.
+
+1059
+01:29:30,500 --> 01:29:35,005
+Um laser capaz de emitir
+um raio de antimatéria puro.
+
+1060
+01:29:35,038 --> 01:29:37,641
+Quer dizer que vai matá-lo?
+
+1061
+01:29:37,674 --> 01:29:38,842
+Qual foi o crime dele?
+
+1062
+01:29:38,875 --> 01:29:40,844
+Você viu o que aconteceu
+com o Eddie.
+
+1063
+01:29:40,877 --> 01:29:43,580
+A sociedade
+precisa ser protegida.
+
+1064
+01:29:43,613 --> 01:29:45,915
+Exatamente, dr. Scott.
+
+1065
+01:29:45,949 --> 01:29:49,486
+Agora, Frank N. Furter,
+chegou a sua hora.
+
+1066
+01:29:49,519 --> 01:29:53,156
+Diga "adeus" a tudo isto
+
+1067
+01:29:54,624 --> 01:29:58,695
+e "olá" ao esquecimento.
+
+1068
+01:31:50,040 --> 01:31:51,608
+Meu Deus!
+
+1069
+01:31:53,076 --> 01:31:54,544
+Você os matou!
+
+1070
+01:31:54,577 --> 01:31:57,280
+Achava que gostasse deles.
+
+1071
+01:31:57,314 --> 01:31:59,082
+Eles gostavam de você.
+
+1072
+01:31:59,849 --> 01:32:02,252
+Eles não gostavam de mim!
+
+1073
+01:32:03,253 --> 01:32:05,922
+Eles nunca gostaram de mim!
+
+1074
+01:32:05,955 --> 01:32:07,957
+Você fez bem.
+
+1075
+01:32:21,771 --> 01:32:25,108
+Uma decisão
+precisava ser tomada.
+
+1076
+01:32:25,141 --> 01:32:27,911
+Para mim, você fez bem.
+
+1077
+01:32:29,045 --> 01:32:36,319
+Dr. Scott, eu sinto muito
+pelo seu sobrinho.
+
+1078
+01:32:36,353 --> 01:32:41,424
+Eddie, sim.
+Talvez tenha sido melhor assim.
+
+1079
+01:32:43,927 --> 01:32:45,829
+Você deve partir agora,
+dr. Scott,
+
+1080
+01:32:45,862 --> 01:32:48,198
+enquanto ainda é possível.
+
+1081
+01:32:48,231 --> 01:32:53,970
+Vamos mandar a casa inteira
+para o planeta Transexual,
+
+1082
+01:32:54,004 --> 01:32:57,073
+na galáxia de Transilvânia.
+
+1083
+01:32:58,908 --> 01:32:59,909
+Vão!
+
+1084
+01:33:01,277 --> 01:33:02,445
+Agora!
+
+1085
+01:33:15,525 --> 01:33:18,695
+A nossa nobre missão
+está quase concluída,
+
+1086
+01:33:20,730 --> 01:33:22,832
+minha bela irmã.
+
+1087
+01:33:24,034 --> 01:33:25,502
+Logo estaremos de volta
+
+1088
+01:33:25,535 --> 01:33:30,040
+às praias banhadas pela Lua
+do nosso amado planeta.
+
+1089
+01:33:32,542 --> 01:33:35,578
+Doce Transexual...
+
+1090
+01:33:37,914 --> 01:33:39,983
+Terra da noite.
+
+1091
+01:33:41,785 --> 01:33:47,857
+Voltar a cantar e dançar
+aos seus sombrios refrões...
+
+1092
+01:33:52,062 --> 01:33:58,368
+Dar aquele passo à direita...
+
+1093
+01:34:00,804 --> 01:34:04,140
+Mas é o movimento pélvico...
+
+1094
+01:34:04,174 --> 01:34:07,577
+<i>Que leva você à loucura</i>
+
+1095
+01:34:07,610 --> 01:34:15,318
+E o nosso mundo irá fazer
+a dança do tempo novamente.
+
+1096
+01:36:26,461 --> 01:36:28,196
+E rastejando
+
+1097
+01:36:29,831 --> 01:36:31,600
+pela face do planeta,
+
+1098
+01:36:33,235 --> 01:36:35,003
+alguns insetos,
+
+1099
+01:36:36,672 --> 01:36:38,774
+chamados de raça humana,
+
+1100
+01:36:41,677 --> 01:36:43,345
+perdidos no tempo
+
+1101
+01:36:46,581 --> 01:36:48,784
+e perdidos no espaço...
+
+1102
+01:36:50,052 --> 01:36:51,787
+E sem significado.
+
+1103
+01:36:53,455 --> 01:37:01,463
+<i>Significado.</i>
+
+1104
+01:37:10,839 --> 01:37:14,843
+{\an5}<i>Tradução e Legendas</i></i>
+<i>DREI MARC</i>
+

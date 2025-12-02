@@ -7,7 +7,61 @@ const PLACEHOLDER_IMG = "https://via.placeholder.com/500x750/111/fff?text=Sem+Im
 
 let player = null;
 
-// --- 1. INTRODUÇÃO ---
+// --- 1. LÓGICA DE BUSCA (NOVO) ---
+const searchInput = document.getElementById('search-input');
+searchInput.addEventListener('input', function(e) {
+    const term = e.target.value.toLowerCase();
+    
+    // Se estiver vazio, volta para a Home
+    if (term.length === 0) {
+        document.getElementById("search-results-view").style.display = "none";
+        document.getElementById("categories-menu").style.display = "block";
+        return;
+    }
+
+    // Esconde tudo e mostra tela de busca
+    document.getElementById("categories-menu").style.display = "none";
+    document.getElementById("movies-view").style.display = "none";
+    document.getElementById("actor-details-view").style.display = "none";
+    
+    const searchView = document.getElementById("search-results-view");
+    searchView.style.display = "block";
+    const searchGrid = document.getElementById("search-grid");
+    searchGrid.innerHTML = "";
+
+    // Filtra no catalogo
+    let foundMovies = [];
+    catalogo.forEach(cat => {
+        cat.filmes.forEach(film => {
+            if (film.name.toLowerCase().includes(term)) {
+                foundMovies.push(film);
+            }
+        });
+    });
+
+    // Remove duplicados (caso o mesmo filme esteja em 2 categorias)
+    foundMovies = [...new Map(foundMovies.map(item => [item.id, item])).values()];
+
+    // Renderiza
+    if (foundMovies.length === 0) {
+        searchGrid.innerHTML = "<h3>Nenhum filme encontrado.</h3>";
+    } else {
+        foundMovies.forEach(async (movieRef) => {
+            const movieData = await fetchMovieData(movieRef.id);
+            if (movieData) {
+                const posterSrc = movieData.poster_path ? `${IMG_URL}${movieData.poster_path}` : PLACEHOLDER_IMG;
+                const card = document.createElement("div");
+                card.className = "movie-card";
+                card.innerHTML = `<img src="${posterSrc}"><p class="movie-title">${movieData.title}</p>`;
+                card.onclick = () => openMovieDetails(movieData);
+                searchGrid.appendChild(card);
+            }
+        });
+    }
+});
+
+
+// --- 2. INTRODUÇÃO ---
 function startExperience() {
     const introDiv = document.getElementById("intro-animation");
     const logo = document.querySelector(".intro-logo");
@@ -38,7 +92,7 @@ function enterFullScreen() {
     else if (elem.webkitRequestFullscreen) elem.webkitRequestFullscreen();
 }
 
-// --- 2. API FETCHERS ---
+// --- 3. API FETCHERS ---
 async function fetchMovieData(id) {
     try {
         let response = await fetch(`${BASE_URL}/movie/${id}?api_key=${API_KEY}${LANGUAGE}`);
@@ -65,11 +119,9 @@ async function fetchCast(id) {
 // BUSCA DETALHES DA PESSOA
 async function fetchActorDetails(personId) {
     try {
-        // Tenta PT-BR
         let response = await fetch(`${BASE_URL}/person/${personId}?api_key=${API_KEY}${LANGUAGE}`);
         let data = await response.json();
 
-        // Se bio vazia, busca EN-US
         if (!data.biography || data.biography.trim() === "") {
             const responseEn = await fetch(`${BASE_URL}/person/${personId}?api_key=${API_KEY}&language=en-US`);
             const dataEn = await responseEn.json();
@@ -90,7 +142,7 @@ async function fetchActorCredits(personId) {
 }
 
 
-// --- 3. MENU CATEGORIAS ---
+// --- 4. MENU CATEGORIAS ---
 async function renderCategoryMenu() {
     const menuGrid = document.getElementById("categories-grid");
     menuGrid.innerHTML = "";
@@ -117,7 +169,7 @@ async function renderCategoryMenu() {
     }
 }
 
-// --- 4. LISTA FILMES ---
+// --- 5. LISTA FILMES ---
 async function openCategoryPage(categoryObj) {
     document.getElementById("categories-menu").style.display = "none";
     document.getElementById("movies-view").style.display = "block";
@@ -140,8 +192,10 @@ async function openCategoryPage(categoryObj) {
     }
 }
 
-// --- 5. DETALHES DO FILME ---
+// --- 6. DETALHES DO FILME ---
 function openMovieDetails(movie) {
+    // Esconde tela de busca se estiver aberta
+    document.getElementById("search-results-view").style.display = "none";
     document.getElementById("movies-view").style.display = "none";
     document.getElementById("actor-details-view").style.display = "none"; 
 
@@ -160,7 +214,7 @@ function openMovieDetails(movie) {
     document.getElementById("btn-cast").onclick = () => openCastScreen(movie);
 }
 
-// --- 6. ATORES (LISTA) ---
+// --- 7. ATORES (LISTA) ---
 async function openCastScreen(movie) {
     document.getElementById("movie-details-view").style.display = "none";
     document.getElementById("cast-view").style.display = "block";
@@ -181,7 +235,7 @@ async function openCastScreen(movie) {
     });
 }
 
-// --- 7. PERFIL DO ATOR (ATUALIZADO: SEM BOTÃO E SEM LINKS) ---
+// --- 8. PERFIL DO ATOR ---
 async function openActorView(actorId) {
     document.getElementById("cast-view").style.display = "none";
     const actorView = document.getElementById("actor-details-view");
@@ -200,11 +254,10 @@ async function openActorView(actorId) {
     const place = details.place_of_birth ? ` (${details.place_of_birth})` : "";
     document.getElementById("actor-birth").innerText = `Nascimento: ${bday}${place}`;
     
-    // BIO APENAS TEXTO (Sem botão)
     const bioText = details.biography || "Biografia não disponível.";
     document.getElementById("actor-bio").innerHTML = bioText.replace(/\n/g, '<br>');
 
-    // Filmografia (NÃO CLICÁVEL)
+    // Filmografia
     const grid = document.getElementById("actor-movies-grid");
     grid.innerHTML = "";
 
@@ -212,22 +265,18 @@ async function openActorView(actorId) {
         if (movie.poster_path) {
             const card = document.createElement("div");
             card.className = "movie-card";
-            // Remove o cursor de mãozinha para indicar que não clica
-            card.style.cursor = "default"; 
+            card.style.cursor = "default";
             card.innerHTML = `<img src="${IMG_URL}${movie.poster_path}"><p class="movie-title">${movie.title}</p>`;
-            
-            // REMOVIDO O ONCLICK
-            // card.onclick = () => ...
-            
             grid.appendChild(card);
         }
     });
 }
 
-// --- 8. PLAYER PLYR ---
+// --- 9. PLAYER PLYR ---
 async function playWithPlyr(movie) {
     const overlay = document.getElementById("video-overlay");
     const container = document.getElementById("video-container");
+    const pausedScreen = document.getElementById("paused-screen");
     
     let videoUrl = "";
     if (typeof driveMap !== 'undefined' && driveMap[movie.id]) {
@@ -239,6 +288,7 @@ async function playWithPlyr(movie) {
     const srtPath = `srt/${movie.id}.srt`;
 
     overlay.style.display = "flex";
+    pausedScreen.style.display = "none"; 
 
     let trackHTML = "";
     try {
@@ -271,6 +321,23 @@ async function playWithPlyr(movie) {
         player.toggleCaptions(true);
         player.play();
     });
+
+    // EVENTOS PAUSE/PLAY
+    player.on('pause', () => {
+        if (!player.ended) {
+            pausedScreen.style.display = "flex";
+        }
+    });
+
+    player.on('play', () => {
+        pausedScreen.style.display = "none";
+    });
+}
+
+window.resumeVideo = function() {
+    if (player) {
+        player.play();
+    }
 }
 
 function srtToVtt(srtData) {
@@ -280,13 +347,23 @@ function srtToVtt(srtData) {
 // --- NAVEGAÇÃO ---
 window.goHome = function() {
     document.getElementById("movies-view").style.display = "none";
+    document.getElementById("search-results-view").style.display = "none";
     document.getElementById("categories-menu").style.display = "block";
     document.getElementById("movies-grid").innerHTML = "";
+    
+    // Limpa a busca
+    document.getElementById('search-input').value = "";
 }
 
 window.goBackToMovies = function() {
     document.getElementById("movie-details-view").style.display = "none";
-    document.getElementById("movies-view").style.display = "block";
+    
+    // Se estava buscando, volta pra busca. Se não, volta pra categoria.
+    if (document.getElementById('search-input').value !== "") {
+        document.getElementById("search-results-view").style.display = "block";
+    } else {
+        document.getElementById("movies-view").style.display = "block";
+    }
 }
 
 window.closeCastView = function() {
@@ -301,11 +378,21 @@ window.closeActorView = function() {
 
 window.closeVideoPlayer = function() {
     document.getElementById("video-overlay").style.display = "none";
+    document.getElementById("paused-screen").style.display = "none";
     if (player) {
         player.destroy();
         player = null;
     }
     document.getElementById("video-container").innerHTML = "";
 }
+
+// FECHAR COM ESC
+document.addEventListener('keydown', function(event) {
+    if (event.key === "Escape") {
+        if(document.getElementById("video-overlay").style.display === "flex") {
+            window.closeVideoPlayer();
+        }
+    }
+});
 
 if (typeof catalogo !== 'undefined') renderCategoryMenu();
